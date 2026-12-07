@@ -26,254 +26,210 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
-<style>
-  :root{
-    --bg:#FCFBFA; --bg-alt:#F5F2EF; --ink:#0A0A0A; --ink-2:#3A3A3A; --muted:#6E6A64;
-    --line:#E7E2DC; --line-2:#D8D2CA; --accent:#FF2966; --accent-deep:#E0104F; --accent-text:#C8104A; --accent-btn:#E0104F;
-    --blush:#F3DED6; --blush-2:#E9C7BC; --char:#20191c;
-    --sans:'Schibsted Grotesk',system-ui,sans-serif; --mono:'JetBrains Mono',monospace;
-  }
-  @media (prefers-color-scheme:dark){:root{
-    --accent-text:#FF5C8A; --accent-btn:#E0104F;
-    --bg:#131011; --bg-alt:#1b1618; --ink:#f4efec; --ink-2:#cdc5c0; --muted:#9c938d;
-    --line:#2c2528; --line-2:#3a3236; --blush:#3a2a2c; --blush-2:#4a3236;
-  }}
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:var(--sans);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 40px}
-  a{color:inherit}
-  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);background:rgba(255,41,102,.07);border:1px solid rgba(255,41,102,.22);border-radius:999px;padding:6px 13px 6px 12px}
-  .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex:none}
-
-  header{position:sticky;top:0;z-index:20;background:rgba(252,251,250,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-  @media (prefers-color-scheme:dark){header{background:rgba(19,16,17,.8)}}
-  .nav{display:flex;align-items:center;justify-content:space-between;height:70px}
-  .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:20px;letter-spacing:-0.02em;text-decoration:none}
-  .brand img{width:22px;height:22px}
-  .nav-links{display:flex;gap:28px;font-size:14.5px;color:var(--ink-2)}
-  .nav-links a{color:inherit;text-decoration:none}
-  .btn{font-family:inherit;font-size:14.5px;font-weight:600;border-radius:999px;padding:11px 20px;cursor:pointer;border:0;text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:transform .18s,box-shadow .2s,background .2s}
-  .btn-primary{background:var(--ink);color:var(--bg)}
-  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px -12px rgba(0,0,0,.5)}
-  .btn-accent{background:var(--accent);color:#fff;box-shadow:0 10px 24px -12px var(--accent)}
-  .btn-accent:hover{transform:translateY(-2px);box-shadow:0 16px 34px -12px var(--accent)}
-
-  .shero{padding:80px 0 20px}
-  .shero h1{font-size:clamp(36px,5vw,60px);font-weight:800;letter-spacing:-0.035em;line-height:1.03;margin:18px 0 0;max-width:16ch;text-wrap:balance}
-  .shero p{font-size:19px;line-height:1.55;color:var(--ink-2);margin-top:20px;max-width:64ch}
-  .facts{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
-  .facts span{font-family:var(--mono);font-size:12px;color:var(--muted);background:var(--bg-alt);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
-  .facts b{color:var(--ink)}
-
-  section.blk{padding:56px 0;border-top:1px solid var(--line);margin-top:48px}
-  section.blk:first-of-type{margin-top:56px}
-  .blk h2{font-size:clamp(22px,2.6vw,30px);font-weight:800;letter-spacing:-0.025em;line-height:1.14;margin:14px 0 0;max-width:24ch;text-wrap:balance}
-  .blk .lead{font-size:16.5px;line-height:1.62;color:var(--ink-2);margin-top:16px;max-width:70ch}
-  .blk p.body{font-size:15.5px;line-height:1.64;color:var(--ink-2);margin-top:14px;max-width:70ch}
-  .blk a,.shero p a,.disclosure a{overflow-wrap:anywhere}
-  .blk p.body a{color:var(--accent-deep);text-decoration:underline;text-underline-offset:2px}
-  @media (prefers-color-scheme:dark){.blk p.body a{color:#ff7aa0}}
-  .blk ul.list{list-style:none;display:flex;flex-direction:column;gap:11px;margin-top:16px;max-width:70ch}
-  .blk ul.list li{display:flex;gap:11px;font-size:15.5px;line-height:1.5;color:var(--ink-2)}
-  .blk ul.list li b{color:var(--ink);font-weight:600}
-  .blk ul.list li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:8px}
-
-  /* highlighted disclosure panel */
-  .disclosure{border:1px solid rgba(255,41,102,.28);background:rgba(255,41,102,.05);border-radius:18px;padding:26px 28px;margin-top:26px;max-width:80ch}
-  .disclosure h3{font-size:12px;font-family:var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
-  .disclosure p{font-size:15.5px;line-height:1.62;color:var(--ink-2)}
-  .disclosure p + p{margin-top:12px}
-  .disclosure a{color:var(--accent-deep);font-weight:600;text-decoration:underline;text-underline-offset:2px;word-break:break-word}
-  @media (prefers-color-scheme:dark){.disclosure a{color:#ff7aa0}}
-  .disclosure .quote{border-left:2px solid var(--accent);padding-left:16px;font-style:italic;color:var(--ink)}
-
-  .note{font-family:var(--mono);font-size:12px;color:var(--muted);margin-top:22px;line-height:1.6;max-width:80ch}
-  .note b{color:var(--ink)}
-
-  /* contact */
-  .contact{padding:0 0 20px}
-  .contact-card{position:relative;overflow:hidden;background:var(--char);color:#F6F1EE;border-radius:24px;padding:44px 48px;margin-top:20px}
-  .contact-card::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 70% at 88% 0%,rgba(255,41,102,.24),transparent 66%);pointer-events:none}
-  .contact-inner{position:relative;display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center}
-  .contact h2{font-size:clamp(24px,2.8vw,34px);font-weight:800;letter-spacing:-0.03em;line-height:1.1;margin:14px 0 0;color:#fff}
-  .contact p{font-size:16px;line-height:1.6;color:#cfc6c1;margin-top:14px;max-width:46ch}
-  .contact .eyebrow{background:rgba(255,41,102,.16);border-color:rgba(255,41,102,.4)}
-  .cmeta{display:flex;flex-direction:column;gap:16px}
-  .cmeta .row{display:flex;flex-direction:column;gap:3px}
-  .cmeta .k{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#9c938d}
-  .cmeta .v{font-size:15.5px;color:#f0eae6}
-  .cmeta .v a{color:#ff7aa0;text-decoration:none}
-
-  /* footer */
-  .site-foot{background:var(--bg-alt);border-top:1px solid var(--line);padding:60px 0 30px;margin-top:64px}
-  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}
-  .foot-brand .brand{color:var(--ink)}
-  .foot-brand>p{font-size:14px;line-height:1.55;color:var(--ink-2);margin:14px 0 0;max-width:32ch}
-  .foot-col h4,.foot-col h3.fh{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
-  .foot-col a{display:block;font-size:14px;color:var(--ink-2);text-decoration:none;padding:6px 0}
-  .foot-col a:hover{color:var(--accent)}
-  .foot-base{display:flex;justify-content:space-between;gap:16px;margin-top:46px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}
-  .foot-base span{font-family:var(--mono);font-size:11.5px;color:var(--muted)}
-
-  @media (max-width:860px){
-    .wrap{padding:0 22px}
-    .nav-links{display:none}
-    .contact-inner,.foot-grid{grid-template-columns:1fr}
-    .foot-grid{grid-template-columns:1fr 1fr}
-    .foot-brand{grid-column:1/-1}
-    .contact-card{padding:32px 26px}
-  }
-
-</style>
+<script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="public/css/site.css" />
+<style>
+/* Hallmark · page: /privacy · shape: Long Document · hero: Banner (title, one line, the dates) · sections: Banner · Document (sticky contents on 4 columns, the policy on 8, verbatim) · Close card · Footer */
+/* Hallmark · waive 44c · hero ends near 60% of the screen, the document starting above the fold · a Banner for a reference page, layout.md § 6 gives docs this posture */
+/* Hallmark · waive 78 · h2 at --text-2xl under a display-s title · a Long Document reads its heads as signposts in the text, so they sit at the title step, not the landing section scale */
+/* hero: Banner, the title and one line, the facts under a hairline */
+.doc-hero { padding-block: var(--space-3xl) 0; }
+.doc-hero h1 { font-size: var(--text-display-s); max-width: 18ch; }
+.doc-hero .subhead { margin-top: var(--space-lg); max-width: 54ch; line-height: 1.6; }
+.doc-hero .subhead a { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); text-underline-offset: 0.2em; }
+.doc-hero .subhead a:hover { color: var(--color-accent-text); }
+.doc-hero .support { margin-top: var(--space-xl); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); }
+.doc-meta { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-xl); margin: var(--space-xl) 0 0; padding-top: var(--space-lg); border-top: 1px solid var(--color-rule); font-size: var(--text-sm); color: var(--color-ink-2); }
+.doc-meta > div { display: flex; flex-wrap: wrap; gap: var(--space-2xs); }
+.doc-meta dt { font-weight: var(--weight-mid); color: var(--color-ink); }
+.doc-meta dd { margin: 0; }
+
+/* the document: contents on 4 columns, sticky; the text on 8 */
+.doc { padding-top: var(--section-gap-s); }
+.doc-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gap-columns); align-items: start; }
+.doc-toc { grid-column: 1 / 5; position: sticky; top: calc(72px + var(--space-xl)); }
+.doc-toc ol { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--color-rule-2); }
+.doc-toc a { display: block; padding: var(--space-xs) 0 var(--space-xs) var(--space-md); margin-left: -1px; border-left: 2px solid transparent; font-size: var(--text-sm); line-height: 1.4; color: var(--color-ink-2); }
+.doc-toc a:hover { color: var(--color-ink); text-decoration: none; border-left-color: var(--color-accent); }
+.doc-toc a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.doc-body { grid-column: 5 / 13; min-width: 0; }
+.doc-sec { padding-block: var(--space-2xl); border-top: 1px solid var(--color-rule); }
+.doc-sec:first-child { padding-top: 0; border-top: 0; }
+.doc-sec:last-child { padding-bottom: 0; }
+.doc-sec h2 { font-size: var(--text-2xl); line-height: 1.15; max-width: 28ch; }
+.doc-sec h3 { font-size: var(--text-lg); line-height: 1.3; }
+.doc-sec > p, .doc-list li, .doc-box p { max-width: 58ch; line-height: 1.7; color: var(--color-ink-2); }
+.doc-sec > p { margin-top: var(--space-md); }
+.doc-sec > p.lead { font-size: var(--text-lead); line-height: 1.6; color: var(--color-ink-2); max-width: 60ch; }
+.doc-sec a:not(.btn) { color: var(--color-ink); text-decoration: underline; text-decoration-color: var(--color-accent); text-underline-offset: 0.2em; overflow-wrap: anywhere; }
+.doc-sec a:not(.btn):hover { color: var(--color-accent-text); }
+.doc-sec a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.doc-list { margin: var(--space-md) 0 0; padding-left: 1.2em; display: grid; gap: var(--space-sm); }
+.doc-list li::marker { color: var(--color-muted); }
+.doc-note { margin-top: var(--space-xl); padding-left: var(--space-md); border-left: 2px solid var(--color-rule-2); font-size: var(--text-sm); line-height: 1.65; color: var(--color-ink-2); max-width: 60ch; }
+.doc-box { margin-top: var(--space-xl); padding: var(--space-xl); border-radius: var(--radius-card); background: var(--color-paper-2); }
+.doc-box h3 { margin-bottom: var(--space-sm); }
+.doc-box p + p { margin-top: var(--space-sm); }
+.doc-box .quote { color: var(--color-ink); }
+
+@media (max-width: 60rem) {
+  .doc-grid { grid-template-columns: minmax(0, 1fr); }
+  .doc-toc { position: static; grid-column: auto; margin-bottom: var(--space-2xl); }
+  .doc-body { grid-column: auto; }
+}
+@media (max-width: 40rem) {
+  .doc-box { padding: var(--space-lg); }
+  .doc-toc a { padding-left: var(--space-sm); font-size: var(--text-xs); white-space: nowrap; }
+}
+</style>
 <!-- RB2B visitor identification -->
 <script>!function(key) {if (window.reb2b) return;window.reb2b = {loaded: true};var s = document.createElement("script");s.async = true;s.src = "https://ddwl4m2hdecbv.cloudfront.net/b/" + key + "/" + key + ".js.gz";document.getElementsByTagName("script")[0].parentNode.insertBefore(s, document.getElementsByTagName("script")[0]);}("EN4M0HJ1P5OM");</script>
 </head>
 <body>
+<a class="skip" href="#top">Skip to content</a>
 <header>
-  <nav class="wrap nav">
-    <a class="brand" href="index.html"><img src="public/assets/logos/dopplr-mark.png" alt="" />dopplr</a>
-    <div class="nav-links">
-      <a href="innerwear.html">Innerwear</a>
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="index.html" aria-label="Dopplr home"><img src="public/assets/logos/dopplr-mark.png" alt="" width="54" height="42" />dopplr</a>
+    <div class="nav-links" id="nav-links">
       <a href="dresswear.html">Dresswear</a>
+      <a href="innerwear.html">Innerwear</a>
       <a href="how-it-works.html">How it works</a>
       <a href="pricing.html">Pricing</a>
       <a href="results-enamor.html">Results</a>
       <a href="faq.html">FAQ</a>
+      <a class="m-only" href="https://calendar.app.google/67bdHT71dR5V6fka7" target="_blank" rel="noopener">Book a demo</a>
     </div>
-    <a class="btn btn-primary" href="https://calendar.app.google/67bdHT71dR5V6fka7" target="_blank" rel="noopener">Book a demo</a>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="https://calendar.app.google/67bdHT71dR5V6fka7" target="_blank" rel="noopener">Book a demo</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
   </nav>
 </header>
-
-<main>
-  <section class="wrap shero">
-    <span class="eyebrow">Privacy Policy</span>
-    <h1>Website privacy policy.</h1>
-    <p>This policy explains what happens when you visit our website (dopplr.info and related pages): what we collect, the cookies and technologies we use, the partners that help us understand and reach business visitors, and the choices you have. Looking for how we handle shopper data inside the Dopplr product? That's covered separately on our <a href="security.html" style="color:var(--accent-deep);text-decoration:underline;text-underline-offset:2px">Security &amp; Privacy</a> page.</p>
-    <div class="facts">
-      <span><b>Effective</b>&nbsp; August 12, 2026</span>
-      <span><b>Last updated</b>&nbsp; August 12, 2026</span>
-      <span>Applies to the marketing website</span>
+<main id="top">
+  <section class="doc-hero" id="hero">
+    <div class="wrap">
+      <h1>Website privacy policy.</h1>
+      <p class="subhead">This policy explains what happens when you visit our website (dopplr.info and related pages): what we collect, the cookies and technologies we use, the partners that help us understand and reach business visitors, and the choices you have. Looking for how we handle shopper data inside the Dopplr product? That’s covered separately on our <a href="security.html">Security &amp; Privacy</a> page.</p>
+      <dl class="doc-meta">
+        <div><dt>Effective</dt><dd>August 12, 2026</dd></div>
+        <div><dt>Last updated</dt><dd>August 12, 2026</dd></div>
+        <div><dt>Applies to</dt><dd>the marketing website</dd></div>
+      </dl>
     </div>
   </section>
 
-  <!-- 1 · what we collect -->
-  <section class="blk">
-    <div class="wrap">
-      <span class="eyebrow">What we collect</span>
-      <h2>Information we collect when you visit.</h2>
-      <p class="body">We collect information in three ways:</p>
-      <ul class="list">
-        <li><b>Information you give us.</b> When you book a call, request a demo, or email us, we collect what you send, such as your name, work email, company, and message.</li>
-        <li><b>Information collected automatically.</b> Like most websites, we and our providers use cookies and similar technologies to record standard data such as your IP address, device and browser type, pages viewed, referring page, and how you interact with the site.</li>
-        <li><b>Information from data partners.</b> We work with online data partners and vendors that help us recognize business visitors and understand which organizations are engaging with us, as described below.</li>
-      </ul>
-    </div>
-  </section>
+  <section class="doc" id="document">
+    <div class="wrap doc-grid">
+      <nav class="doc-toc" aria-label="On this page">
+        <ol>
+          <li><a href="#collect">What we collect</a></li>
+          <li><a href="#cookies">Cookies &amp; tracking</a></li>
+          <li><a href="#partners">Data partners &amp; visitor identification</a></li>
+          <li><a href="#use">How we use it</a></li>
+          <li><a href="#sharing">Sharing</a></li>
+          <li><a href="#choices">Your choices &amp; rights</a></li>
+          <li><a href="#retention">Retention, transfers &amp; changes</a></li>
+        </ol>
+      </nav>
+      <div class="doc-body">
+        <div class="doc-sec" id="collect">
+          <h2>Information we collect when you visit.</h2>
+          <p>We collect information in three ways:</p>
+          <ul class="doc-list">
+            <li><b>Information you give us.</b> When you book a call, request a demo, or email us, we collect what you send, such as your name, work email, company, and message.</li>
+            <li><b>Information collected automatically.</b> Like most websites, we and our providers use cookies and similar technologies to record standard data such as your IP address, device and browser type, pages viewed, referring page, and how you interact with the site.</li>
+            <li><b>Information from data partners.</b> We work with online data partners and vendors that help us recognize business visitors and understand which organizations are engaging with us, as described below.</li>
+          </ul>
+        </div>
 
-  <!-- 2 · cookies -->
-  <section class="blk">
-    <div class="wrap">
-      <span class="eyebrow">Cookies &amp; tracking</span>
-      <h2>Cookies and similar technologies.</h2>
-      <p class="body">We use cookies, tags, pixels, and local storage to operate the site, remember preferences, measure traffic, and understand engagement. Some of these technologies are set by third-party providers acting on our behalf. Most browsers let you refuse or delete cookies through their settings; note that parts of the site may not function as intended if you do.</p>
-    </div>
-  </section>
+        <div class="doc-sec" id="cookies">
+          <h2>Cookies and similar technologies.</h2>
+          <p>We use cookies, tags, pixels, and local storage to operate the site, remember preferences, measure traffic, and understand engagement. Some of these technologies are set by third-party providers acting on our behalf. Most browsers let you refuse or delete cookies through their settings; note that parts of the site may not function as intended if you do.</p>
+        </div>
 
-  <!-- 3 · data partners / RB2B disclosure -->
-  <section class="blk">
-    <div class="wrap">
-      <span class="eyebrow">Data partners &amp; visitor identification</span>
-      <h2>How our data partners work, and how to opt out.</h2>
-      <p class="body">To reach the businesses most likely to benefit from Dopplr, we use visitor-identification and marketing technologies (including RB2B) that may associate your website activity with information already held about you, including your business email address, so that we or our providers can follow up. You can opt out at any time using the links below.</p>
-      <div class="disclosure">
-        <h3>Data partner disclosure</h3>
-        <p class="quote">When you visit or log in to our website, cookies and similar technologies may be used by our online data partners or vendors to associate these activities with other personal information they or others have about you, including by association with your email. We (or service providers acting on our behalf) may then send communications and marketing to these email addresses.</p>
-        <p>You may opt out of receiving this advertising and identification by visiting <a href="https://app.retention.com/optout" target="_blank" rel="noopener">https://app.retention.com/optout</a>.</p>
-        <p>If you are located in the EU, UK, or EEA, you may also opt out through the GDPR-specific path at <a href="https://www.rb2b.com/rb2b-gdpr-opt-out" target="_blank" rel="noopener">https://www.rb2b.com/rb2b-gdpr-opt-out</a>.</p>
+        <div class="doc-sec" id="partners">
+          <h2>How our data partners work, and how to opt out.</h2>
+          <p>To reach the businesses most likely to benefit from Dopplr, we use visitor-identification and marketing technologies (including RB2B) that may associate your website activity with information already held about you, including your business email address, so that we or our providers can follow up. You can opt out at any time using the links below.</p>
+          <div class="doc-box">
+            <h3>Data partner disclosure</h3>
+            <p class="quote">When you visit or log in to our website, cookies and similar technologies may be used by our online data partners or vendors to associate these activities with other personal information they or others have about you, including by association with your email. We (or service providers acting on our behalf) may then send communications and marketing to these email addresses.</p>
+            <p>You may opt out of receiving this advertising and identification by visiting <a href="https://app.retention.com/optout" target="_blank" rel="noopener">https://app.retention.com/optout</a>.</p>
+            <p>If you are located in the EU, UK, or EEA, you may also opt out through the GDPR-specific path at <a href="https://www.rb2b.com/rb2b-gdpr-opt-out" target="_blank" rel="noopener">https://www.rb2b.com/rb2b-gdpr-opt-out</a>.</p>
+          </div>
+        </div>
+
+        <div class="doc-sec" id="use">
+          <h2>How we use this information.</h2>
+          <ul class="doc-list">
+            <li>To respond to your enquiries and provide the demos, calls, and information you request.</li>
+            <li>To operate, secure, measure, and improve the website.</li>
+            <li>To identify organizations that may be a fit for Dopplr and send relevant business communications and marketing.</li>
+            <li>To comply with our legal obligations and enforce our terms.</li>
+          </ul>
+        </div>
+
+        <div class="doc-sec" id="sharing">
+          <h2>Who we share it with.</h2>
+          <p>We share information with service providers and data partners that perform functions on our behalf, such as hosting, analytics, visitor identification, and communications, and only for those purposes. We may also disclose information where required by law, to protect our rights, or in connection with a corporate transaction. We do not sell your personal information for money.</p>
+        </div>
+
+        <div class="doc-sec" id="choices">
+          <h2>Your choices and rights.</h2>
+          <ul class="doc-list">
+            <li><b>Opt out of data-partner identification and marketing</b> using the links in the disclosure above.</li>
+            <li><b>Control cookies</b> through your browser settings.</li>
+            <li><b>Unsubscribe</b> from marketing emails using the link in any message.</li>
+            <li><b>Exercise regional rights.</b> Depending on where you live (for example under GDPR or CCPA/CPRA), you may have rights to access, correct, delete, or restrict use of your personal information, and to opt out of certain sharing. To make a request, contact us at <a href="mailto:sresht@highstreet3d.co">sresht@highstreet3d.co</a>.</li>
+          </ul>
+        </div>
+
+        <div class="doc-sec" id="retention">
+          <h2>Retention, international transfers, and updates.</h2>
+          <p><b>Retention.</b> We keep website and contact information only as long as needed for the purposes described here or as required by law.</p>
+          <p><b>International transfers.</b> We operate in the United States and India, and our providers may process information in other countries. Where required, we put appropriate safeguards in place for cross-border transfers.</p>
+          <p><b>Changes.</b> We may update this policy from time to time. When we do, we will revise the “Last updated” date above, and material changes will be reflected on this page.</p>
+          <p class="doc-note"><b>Note:</b> this policy covers our marketing website only. It is not legal advice; the specific technologies and partners we use may change as we refine our go-to-market.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- 4 · how we use -->
-  <section class="blk">
+  <section class="contact" id="contact">
     <div class="wrap">
-      <span class="eyebrow">How we use it</span>
-      <h2>How we use this information.</h2>
-      <ul class="list">
-        <li>To respond to your enquiries and provide the demos, calls, and information you request.</li>
-        <li>To operate, secure, measure, and improve the website.</li>
-        <li>To identify organizations that may be a fit for Dopplr and send relevant business communications and marketing.</li>
-        <li>To comply with our legal obligations and enforce our terms.</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 5 · sharing -->
-  <section class="blk">
-    <div class="wrap">
-      <span class="eyebrow">Sharing</span>
-      <h2>Who we share it with.</h2>
-      <p class="body">We share information with service providers and data partners that perform functions on our behalf, such as hosting, analytics, visitor identification, and communications, and only for those purposes. We may also disclose information where required by law, to protect our rights, or in connection with a corporate transaction. We do not sell your personal information for money.</p>
-    </div>
-  </section>
-
-  <!-- 6 · your choices -->
-  <section class="blk">
-    <div class="wrap">
-      <span class="eyebrow">Your choices &amp; rights</span>
-      <h2>Your choices and rights.</h2>
-      <ul class="list">
-        <li><b>Opt out of data-partner identification and marketing</b> using the links in the disclosure above.</li>
-        <li><b>Control cookies</b> through your browser settings.</li>
-        <li><b>Unsubscribe</b> from marketing emails using the link in any message.</li>
-        <li><b>Exercise regional rights.</b> Depending on where you live (for example under GDPR or CCPA/CPRA), you may have rights to access, correct, delete, or restrict use of your personal information, and to opt out of certain sharing. To make a request, contact us at <a href="mailto:sresht@highstreet3d.co">sresht@highstreet3d.co</a>.</li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- 7 · retention, transfers, changes -->
-  <section class="blk">
-    <div class="wrap">
-      <span class="eyebrow">Retention, transfers &amp; changes</span>
-      <h2>Retention, international transfers, and updates.</h2>
-      <p class="body"><b>Retention.</b> We keep website and contact information only as long as needed for the purposes described here or as required by law.</p>
-      <p class="body"><b>International transfers.</b> We operate in the United States and India, and our providers may process information in other countries. Where required, we put appropriate safeguards in place for cross-border transfers.</p>
-      <p class="body"><b>Changes.</b> We may update this policy from time to time. When we do, we will revise the "Last updated" date above, and material changes will be reflected on this page.</p>
-      <p class="note"><b>Note:</b> this policy covers our marketing website only. It is not legal advice; the specific technologies and partners we use may change as we refine our go-to-market.</p>
-    </div>
-  </section>
-
-  <!-- contact -->
-  <section class="contact wrap" id="contact">
-    <div class="contact-card">
-      <div class="contact-inner">
-        <div>
-          <span class="eyebrow">Privacy questions</span>
-          <h2>Questions about your data or this policy?</h2>
-          <p>Reach our US team and we'll help with access, deletion, opt-out, or anything else about how we handle website data.</p>
-        </div>
-        <div class="cmeta">
-          <div class="row"><span class="k">Email</span><span class="v"><a href="mailto:sresht@highstreet3d.co">sresht@highstreet3d.co</a></span></div>
-          <div class="row"><span class="k">US support</span><span class="v">Mon–Fri · 9:00am–6:00pm ET</span></div>
-          <div class="row"><span class="k">Presence</span><span class="v">US HQ, Edison, NJ · Bengaluru, IN</span></div>
+      <div class="contact-card">
+        <div class="contact-inner">
+          <div>
+            <h2>Questions about your data or this policy?</h2>
+            <p>Reach our US team and we’ll help with access, deletion, opt-out, or anything else about how we handle website data.</p>
+          </div>
+          <dl class="cmeta">
+            <div class="row"><dt class="k">Email</dt><dd class="v"><a href="mailto:sresht@highstreet3d.co">sresht@highstreet3d.co</a></dd></div>
+            <div class="row"><dt class="k">US support</dt><dd class="v">Monday to Friday, 9:00am to 6:00pm ET</dd></div>
+            <div class="row"><dt class="k">Presence</dt><dd class="v">US HQ, Edison, NJ, and Bengaluru, IN</dd></div>
+          </dl>
         </div>
       </div>
     </div>
   </section>
 </main>
-
 <footer class="site-foot">
   <div class="wrap foot-grid">
     <div class="foot-brand">
-      <a class="brand" href="index.html"><img src="public/assets/logos/dopplr-mark.png" alt="" />dopplr</a>
+      <a class="brand" href="index.html" aria-label="Dopplr home"><img src="public/assets/logos/dopplr-mark.png" alt="" width="54" height="42" />dopplr</a>
       <p>Category-specific try-on for innerwear and dresswear: measurements only, no photos, no camera.</p>
+      <div class="foot-backers">
+        <img src="public/assets/logos/cornerstone.png" alt="Cornerstone Ventures" width="1200" height="600" loading="lazy" />
+        <img src="public/assets/logos/batvc.jpg" alt="BAT VC" width="200" height="200" loading="lazy" />
+        <img src="public/assets/logos/flipkart.svg" alt="Flipkart Ventures" width="1200" height="800" loading="lazy" />
+        <img src="public/assets/logos/fef.png" alt="Fashion Entrepreneur Fund" width="300" height="168" loading="lazy" />
+      </div>
     </div>
     <div class="foot-col">
       <h3 class="fh">Categories</h3>
-      <a href="innerwear.html">Innerwear</a>
       <a href="dresswear.html">Dresswear</a>
+      <a href="innerwear.html">Innerwear</a>
       <a href="compare.html">Dopplr vs AI try-on</a>
     </div>
     <div class="foot-col">
@@ -283,6 +239,8 @@
       <a href="faq.html">FAQ</a>
       <a href="security.html">Security &amp; Privacy</a>
       <a href="privacy.html">Privacy Policy</a>
+      <a href="studios.html">For studios</a>
+      <a href="partners.html">Partners</a>
     </div>
     <div class="foot-col">
       <h3 class="fh">Get started</h3>
@@ -292,10 +250,16 @@
     </div>
   </div>
   <div class="wrap foot-base">
-    <span>Highstreet 3D, Inc. - Delaware C-Corp · US HQ Edison, NJ · Bengaluru, IN</span>
+    <span>Highstreet 3D, Inc., a Delaware C-Corp. US HQ Edison, NJ, and Bengaluru, IN.</span>
     <span>© 2026 Dopplr</span>
   </div>
 </footer>
+<script>
+(function(){
+  var tg=document.querySelector(".nav-toggle"), links=document.getElementById("nav-links");
+  if(tg&&links) tg.addEventListener("click",function(){ var o=links.classList.toggle("open"); tg.setAttribute("aria-expanded",String(o)); });
+})();
+</script>
 <script src="public/js/site.js" defer></script>
 </body>
 </html>

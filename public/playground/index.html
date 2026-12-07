@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Gwynne Draped Strapless Maxi – Demo PDP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500;600&display=swap">
+<style>
+:root{
+  --bg:#fff; --ink:#1b1b1b; --muted:#6d6a67; --line:#e4e0dc; --soft:#f6f3f0;
+  --accent:#1b1b1b; --sale:#a3342b; --studio:#8e8b88; --dop:#9a4a2b;
+  --serif:"Cormorant Garamond", Georgia, serif; --sans:"Jost", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.5}
+button,input{font:inherit;color:inherit}
+a{color:inherit}
+
+/* ---------- store chrome ---------- */
+.promo{background:#1b1b1b;color:#fff;text-align:center;font-size:12px;letter-spacing:.08em;padding:8px 16px}
+header.top{border-bottom:1px solid var(--line);padding:16px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.word{font-family:var(--serif);font-weight:600;font-size:26px;letter-spacing:.32em;text-align:center;white-space:nowrap}
+.nav{display:flex;gap:22px;font-size:13px;letter-spacing:.06em;text-transform:uppercase}
+.icons{display:flex;justify-content:flex-end;gap:18px;font-size:13px}
+@media (max-width:860px){.nav span{display:none}.nav::before{content:"Menu";font-size:12px}.word{font-size:19px;letter-spacing:.22em}.icons>span:not(.bag){display:none}}
+.crumbs{max-width:1280px;margin:0 auto;padding:14px 16px 0;font-size:12px;color:var(--muted)}
+
+/* ---------- PDP ---------- */
+.pdp{max-width:1280px;margin:0 auto;padding:16px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:start}
+@media (max-width:900px){.pdp{grid-template-columns:minmax(0,1fr);gap:22px}}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--soft);display:block}
+.gallery img:first-child{grid-column:1/-1}
+@media (max-width:900px){.gallery{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory}
+  .gallery img{scroll-snap-align:start}.gallery img:first-child{grid-column:auto}}
+@media (min-width:600px) and (max-width:900px){.gallery{grid-auto-columns:48%}}
+@media (max-width:480px){.dcard{grid-template-columns:64px 1fr}.dcard .go{grid-column:2;justify-self:start}}
+.info{position:sticky;top:16px;display:flex;flex-direction:column;gap:18px}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(26px,3vw,34px);line-height:1.1;margin:0}
+.price{display:flex;gap:10px;align-items:baseline;font-size:17px}
+.price s{color:var(--muted);font-size:14px}.price .off{color:var(--sale);font-size:13px;font-weight:500}
+.label{font-size:12px;letter-spacing:.1em;text-transform:uppercase;display:flex;justify-content:space-between;gap:10px}
+.label a{text-transform:none;letter-spacing:0;font-size:13px}
+.swatch{width:34px;height:34px;border-radius:50%;border:1px solid var(--ink);background:center/cover;outline:2px solid #fff;outline-offset:-4px}
+.promo a{color:#fff;text-underline-offset:3px}.promo a[aria-current]{text-decoration:none;font-weight:600}
+.more{max-width:1280px;margin:20px auto 48px;padding:0 16px}
+.mcard{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;margin-top:10px;text-decoration:none;max-width:440px;border:1px solid var(--line);padding:10px}
+.mcard:hover{border-color:var(--ink)}.mcard img{width:120px;aspect-ratio:3/4;object-fit:cover;display:block}
+.mcard b{font-weight:500;display:block}.mcard small{color:var(--muted)}
+.sizes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.size{border:1px solid var(--line);background:#fff;padding:10px 4px;cursor:pointer;font-size:13px;transition:border-color .15s,background .15s}
+.size:hover{border-color:var(--ink)}
+.size[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.size.flash{animation:flash 1.2s ease}
+@keyframes flash{0%,100%{box-shadow:none}30%{box-shadow:0 0 0 3px var(--dop)}}
+.cta{background:var(--ink);color:#fff;border:0;padding:15px;letter-spacing:.12em;text-transform:uppercase;font-size:13px;cursor:pointer}
+.cta:disabled{opacity:.45;cursor:not-allowed}
+.toast{font-size:13px;color:var(--dop);min-height:1.5em;margin-top:-8px}
+.desc{border-top:1px solid var(--line);padding-top:14px;font-size:14px;color:#3a3836}
+.desc ul{padding-left:18px;margin:8px 0 0}
+
+/* ---------- Dopplr entry card (the widget's slot on the PDP) ---------- */
+.dcard{display:grid;grid-template-columns:64px 1fr auto;gap:14px;align-items:center;border:1px solid var(--line);background:var(--soft);
+  padding:12px 14px;cursor:pointer;text-align:left;width:100%}
+.dcard:hover{border-color:var(--ink)}
+.dcard .thumb{width:64px;height:84px;background:var(--studio) center 18%/cover;border-radius:2px}
+.dcard b{display:block;font-weight:500;font-size:14px}
+.dcard small{color:var(--muted);font-size:12.5px;display:block;line-height:1.35;margin-top:2px}
+.dcard .go{font-size:12px;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--ink);white-space:nowrap}
+.dcard .res{color:var(--dop);font-weight:500}
+
+/* ---------- Fit widget (modal) ---------- */
+.scrim{position:fixed;inset:0;background:rgba(20,18,17,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:50}
+.scrim.open{display:flex}
+.fw{background:#fff;width:min(980px,100%);height:min(760px,calc(100dvh - 32px));display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);grid-template-rows:minmax(0,1fr);
+  overflow:hidden;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.25)}
+@media all{
+  .scrim{padding:0;align-items:stretch}
+  .fw{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,46dvh) minmax(0,1fr);max-height:none;height:100dvh;width:100%}
+}
+.close{position:absolute;top:10px;right:10px;z-index:3;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.92);cursor:pointer;font-size:20px;line-height:1}
+.stage{position:relative;background:var(--studio);cursor:grab;touch-action:pan-y;user-select:none;min-height:0;display:flex;flex-direction:column;align-items:stretch}
+.view{flex:1;min-height:0;position:relative}
+.view canvas{position:absolute;inset:0;margin:auto;height:100%!important;width:auto!important;max-width:100%;object-fit:contain}
+.stage.drag{cursor:grabbing}
+.stage canvas{height:100%;max-width:100%;aspect-ratio:9/16;display:block;object-fit:contain}
+@media all{.stage canvas{height:100%;width:auto}}
+.loading{position:absolute;inset:0;display:grid;place-items:center;color:#f4f1ee;font-size:13px;letter-spacing:.06em}
+/* turntable overlays (user, Dec 2): play button in the stage's bottom-right corner; on open the model sways left and
+   right once with "Swipe to drag" on top of her, until the shopper touches it */
+.cue{position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);display:inline-flex;align-items:center;gap:8px;
+  background:rgba(255,255,255,.95);border-radius:999px;padding:8px 16px 8px 11px;font-size:13px;letter-spacing:.03em;color:var(--ink);
+  box-shadow:0 4px 16px rgba(0,0,0,.18);pointer-events:none;white-space:nowrap;transition:opacity .35s}
+.cue.gone{opacity:0}
+.cue svg{width:38px;height:20px;flex:none}
+.cue .hand{animation:swipe 1.6s ease-in-out infinite}
+.cue .al{animation:nudgeL 1.6s ease-in-out infinite}.cue .ar{animation:nudgeR 1.6s ease-in-out infinite}
+@keyframes swipe{0%,100%{transform:translateX(-5px)}50%{transform:translateX(5px)}}
+@keyframes nudgeL{0%,100%{transform:translateX(-2px)}50%{transform:translateX(0)}}
+@keyframes nudgeR{0%,100%{transform:translateX(0)}50%{transform:translateX(2px)}}
+@media (prefers-reduced-motion:reduce){.cue .hand,.cue .al,.cue .ar{animation:none}}
+.playbtn{position:absolute;right:12px;bottom:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.95);
+  box-shadow:0 2px 10px rgba(0,0,0,.18);display:grid;place-items:center;cursor:pointer;color:var(--ink);padding:0}
+.playbtn:hover{background:#fff}.playbtn svg{width:16px;height:16px;display:block}
+.playbtn:focus-visible,.stage:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+.fsbtn{position:absolute;left:12px;bottom:12px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.95);box-shadow:0 2px 10px rgba(0,0,0,.18);display:grid;place-items:center;cursor:pointer;color:var(--ink);padding:0}
+.fsbtn:hover{background:#fff}.fsbtn svg{width:18px;height:18px;display:block}
+@media all{.cue{padding:6px 13px 6px 9px;font-size:12px}.playbtn{width:38px;height:38px;right:10px;bottom:10px}.fsbtn{width:38px;height:38px;left:10px;bottom:10px}}
+.pill{pointer-events:auto;background:rgba(255,255,255,.9);border:0;border-radius:999px;padding:5px 11px;font-size:12px;font-variant-numeric:tabular-nums}
+button.pill{cursor:pointer}
+.tl{position:absolute;top:10px;left:10px;z-index:2;display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.tag{background:rgba(255,255,255,.92);border-radius:999px;padding:6px 12px;font-size:12.5px;line-height:1.3;display:flex;flex-direction:row;flex-wrap:wrap;white-space:nowrap}
+.tag span+span::before{content:"·";margin:0 6px;color:var(--muted)}
+.pen{width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.95);box-shadow:0 2px 10px rgba(0,0,0,.18);display:grid;place-items:center;cursor:pointer;color:var(--ink);padding:0}
+.pen:hover{background:#fff}.pen svg{width:17px;height:17px;display:block}
+
+.panel{display:flex;flex-direction:column;min-height:0;overflow:auto;padding:26px 28px 22px}
+
+.brand{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:8px}
+.brand i{width:7px;height:7px;border-radius:50%;background:var(--dop);display:inline-block}
+.steps{display:flex;gap:6px;margin:14px 0 18px}
+.steps span{height:3px;flex:1;background:var(--line)}
+.steps span.on{background:var(--ink)}
+.panel h2{font-family:var(--serif);font-weight:500;font-size:25.6px;line-height:1.1;margin:0 0 6px}
+.panel p.sub{color:var(--muted);margin:0 0 18px;font-size:15px}
+.step{display:none;flex-direction:column;flex:1;min-height:0}
+.step.on{display:flex}
+.shapes{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:1fr;gap:10px;flex:1;min-height:0}
+.shape{border:1px solid var(--line);background:#fff;padding:14px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:10px;text-align:center;cursor:pointer;min-height:0;overflow:hidden}
+.shape:hover{border-color:#9b9691}
+.shape[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.shape svg{width:auto;height:clamp(48px,14vh,120px);flex:none}
+.shape b{font-weight:500;display:block;font-size:18px}.shape small{color:var(--muted);font-size:13.5px;line-height:1.3;display:block}
+.fields{display:grid;gap:16px}
+.field label{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+.unit{display:inline-flex;border:1px solid var(--line)}
+.unit button{border:0;background:#fff;padding:3px 10px;font-size:12px;cursor:pointer;letter-spacing:0;text-transform:none}
+.unit button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.inrow{display:flex;gap:8px}
+.inbox{flex:1;display:flex;align-items:center;border:1px solid var(--line);padding:0 12px}
+.inbox:focus-within{border-color:var(--ink)}
+.inbox input{border:0;outline:0;padding:12px 0;width:100%;min-width:0;font-size:16px;background:transparent}
+.inbox span{color:var(--muted);font-size:13px}
+.err{color:var(--sale);font-size:13px;min-height:1.4em;margin-top:8px}
+.foot{margin-top:auto;padding-top:14px;padding-bottom:2px;display:flex;gap:10px;align-items:center;position:sticky;bottom:0;background:#fff;box-shadow:0 -10px 12px -8px #fff}
+.foot .cta{flex:1}
+.back{background:none;border:0;padding:10px 4px;cursor:pointer;font-size:13px;text-decoration:underline;text-underline-offset:3px;color:var(--muted)}
+.rec{border:1px solid var(--line);padding:16px;display:grid;gap:4px}
+.rec .big{font-family:var(--serif);font-size:44px;line-height:1;font-weight:500}
+.rec small{color:var(--muted);font-size:13px}
+.cmp{margin-top:16px}
+.cmp .chips{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+.cmp button{border:1px solid var(--line);background:#fff;padding:9px 4px;cursor:pointer;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:0}
+.cmp button small{font-size:11px;color:var(--muted)}
+.cmp button[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.cmp button:disabled{color:#bbb;border-style:dashed;cursor:not-allowed}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:13px;margin:16px 0 0;color:#3a3836}
+.facts dt{color:var(--muted)}.facts dd{margin:0}
+.note{font-size:12.5px;color:var(--muted);margin-top:10px}
+.why{margin-top:22px;display:grid;gap:18px;font-size:16px;line-height:1.5;color:#3a3836}
+.why p{margin:0}.why b{display:block;font-weight:500;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);margin-bottom:1px}
+:focus-visible{outline:2px solid var(--dop);outline-offset:2px}
+.builds,.heights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;flex:1;min-height:0;max-height:440px}
+.build{border:1px solid var(--line);background:#fff;padding:16px 8px 14px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:8px;cursor:pointer;text-align:center;min-height:0;overflow:hidden}
+.build:hover{border-color:#9b9691}.build[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.build svg{width:auto;height:clamp(70px,26vh,220px);flex:none}.build b{font-weight:500;font-size:18px}.build small{color:var(--muted);font-size:13px;line-height:1.3}
+.build .cm{font-size:13px;color:var(--muted)}
+.hfig{display:flex;align-items:flex-end;justify-content:center;height:clamp(70px,26vh,220px);flex:none}
+.sum{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);padding:8px 8px 8px 12px;margin-bottom:16px;font-size:13.5px}
+.edit{border:1px solid var(--ink);background:#fff;padding:6px 14px;min-height:34px;cursor:pointer;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.edit:hover{background:var(--ink);color:#fff}
+/* phones, result step: the model takes the screen, the answer sits in a compact strip below */
+@media all{
+  .fw.res{grid-template-rows:minmax(0,1fr) auto}
+  .fw.res .panel{overflow:visible;padding:12px 16px 14px}
+  .fw.res .brand,.fw.res .steps,.fw.res #s4 h2,.fw.res #resSub{display:none}
+  .fw.res .sum{margin-bottom:10px}
+  .fw.res .rec{display:flex;align-items:baseline;gap:10px;padding:0;border:0}
+  .fw.res .rec .big{font-size:30px}
+  .fw.res .cmp{margin-top:8px}.fw.res .cmp .label{display:none}.fw.res .cmp .chips{margin-top:0}
+  .fw.res .note{margin-top:6px}
+  .fw.res .why{margin-top:10px;gap:8px;font-size:14px}
+  .fw.res .foot{padding-top:10px}
+}
+/* phones: compact step cards (after the base rules so they win) */
+@media all{.panel{padding:14px 16px 14px}.panel .brand{display:none}.steps{margin:0 0 12px}
+  .panel h2{font-size:20px}.panel p.sub{font-size:13.5px;margin-bottom:12px}
+  .shape{flex-direction:row;justify-content:flex-start;text-align:left;padding:8px 10px;gap:10px}.shape svg{height:clamp(34px,6.5vh,56px)}
+  .shape b{font-size:15.5px}.shape small{font-size:12px}
+  .build{padding:8px 6px;gap:4px;justify-content:center}.build svg{height:clamp(44px,13vh,120px)}.hfig{height:clamp(44px,13vh,120px)}
+  .build b{font-size:15.5px}.build small,.build .cm{font-size:12px}}
+/* build + height steps (user, Dec 2): the turntable gets more room, the option cards shrink to a compact row */
+.fw.pick{grid-template-columns:minmax(0,540px) minmax(0,1fr)}
+.fw.pick .builds,.fw.pick .heights{flex:none;max-height:none}
+.fw.pick .build{padding:12px 6px 10px;gap:4px;justify-content:center}
+.fw.pick .build svg,.fw.pick .hfig{height:clamp(56px,13vh,110px)}
+.fw.pick .build b{font-size:16px}.fw.pick .build small,.fw.pick .build .cm{font-size:12px}
+@media all{
+  .fw.pick{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,64dvh) minmax(0,1fr)}
+  .fw.pick .panel p.sub{display:none}.fw.pick .panel h2{font-size:17.6px;margin-bottom:8px}
+  .fw.pick .build{padding:6px 4px;gap:2px}.fw.pick .build svg,.fw.pick .hfig{height:clamp(26px,5vh,42px)}
+  .fw.pick .build b{font-size:14px}.fw.pick .build small,.fw.pick .build .cm{font-size:11px}
+}
+/* phones: collapsible options sheet (user, Dec 2). The bar always says what this screen is (step + choice). */
+.sheetbar{display:none}
+@media all{
+  .sheetbar{display:grid;grid-template-columns:1fr auto auto;grid-template-rows:auto auto;align-items:center;column-gap:8px;
+    width:calc(100% + 32px);margin:-14px -16px 8px;padding:6px 16px 8px;border:0;border-bottom:1px solid var(--line);background:#fff;
+    cursor:pointer;touch-action:none;text-align:left;color:var(--ink);font:inherit}
+  .sheetbar .grip{grid-column:1/-1;justify-self:center;width:38px;height:4px;border-radius:2px;background:#cfcac5;margin-bottom:6px}
+  .sheetbar .sb-t{font-size:14px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .sheetbar .sb-a{font-size:12px;color:var(--muted);letter-spacing:.04em}
+  .sheetbar .chev{width:16px;height:16px;transition:transform .2s}
+  .fw.min .sheetbar .chev{transform:rotate(180deg)}
+  .fw.min,.fw.min.pick,.fw.min.res{grid-template-rows:minmax(0,1fr) auto}
+  .fw.min .panel{overflow:hidden;padding-bottom:max(6px,env(safe-area-inset-bottom))}
+  .fw.min .panel>*:not(.sheetbar){display:none!important}
+  .fw.min .sheetbar{margin-bottom:0;border-bottom:0}
+}
+@media all{
+  .fw,.fw.pick,.fw.res{grid-template-rows:minmax(0,1fr) auto}
+  .panel{max-height:74dvh}
+  .shapes,.builds,.heights{flex:none}
+  .shapes{grid-auto-rows:auto}.shape{min-height:64px}
+}
+.stage:fullscreen{background:var(--studio)}
+/* desktop (user, Dec 2): the fit viewer is the phone layout in a drawer that slides in from the right */
+@media (min-width:761px){
+  .scrim{justify-content:flex-end;align-items:stretch;padding:0}
+  .fw,.fw.pick,.fw.res{width:min(460px,100%);height:100dvh;box-shadow:-20px 0 60px rgba(0,0,0,.25)}
+  .scrim.open .fw{animation:drawerIn .32s cubic-bezier(.2,.8,.2,1)}
+}
+@keyframes drawerIn{from{transform:translateX(100%)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.scrim.open .fw{animation:none}}
+/* user, Dec 2: no top bar on the options; the full-screen button (bottom-left of the turntable) drops / restores them */
+.sheetbar,.fw .sheetbar{display:none!important}
+@media all{.fw.min .panel{display:none}}
+/* maximised turntable: which screen she is on, at the bottom centre; tap to bring the options back */
+.stepchip{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:2;border:0;border-radius:999px;background:rgba(255,255,255,.95);
+  box-shadow:0 2px 10px rgba(0,0,0,.18);padding:9px 16px;font:500 13px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);cursor:pointer;white-space:nowrap}
+@media (min-width:761px){.stepchip{display:none}}
+/* embed mode (dopplr.info playground) */
+body.embed{overflow:hidden;background:#fff}
+body.embed>.promo,body.embed>header,body.embed>.crumbs,body.embed>main,body.embed>.more,body.embed #close{display:none!important}
+body.embed .scrim{background:none;padding:0;justify-content:stretch;align-items:stretch}
+body.embed .fw,body.embed .fw.pick,body.embed .fw.res{width:100%!important;height:100dvh!important;box-shadow:none!important;animation:none!important}
+</style>
+</head>
+<body>
+<div class="promo">DEMO · Dopplr fit preview · <a href="?p=gwynne" id="lk-gwynne">Gwynne</a> · <a href="?p=elora" id="lk-elora">Elora</a></div>
+<header class="top">
+  <nav class="nav"><span>New In</span><span>Dresses</span><span>Occasion</span><span>Sale</span></nav>
+  <div class="word">YOUR STORE</div>
+  <div class="icons"><span>Search</span><span>Account</span><span class="bag">Bag (<span id="bagn">0</span>)</span></div>
+</header>
+<div class="crumbs" id="crumb"></div>
+
+<main class="pdp">
+  <section class="gallery" id="gal" aria-label="Product images"></section>
+
+  <section class="info">
+    <div>
+      <h1 id="ttl"></h1>
+    </div>
+    <div class="price" id="price"></div>
+    <div>
+      <div class="label"><span id="col"></span></div>
+      <div style="margin-top:8px"><div class="swatch" id="sw"></div></div>
+    </div>
+    <div>
+      <div class="label"><span>Size: <span id="sizeLabel">select</span></span><a href="#" onclick="return false">Size guide</a></div>
+      <div class="sizes" id="pdpSizes" style="margin-top:8px"></div>
+    </div>
+
+    <button class="dcard" id="openFit" type="button" aria-haspopup="dialog">
+      <span class="thumb" id="dthumb"></span>
+      <span><b id="dTitle">See it on your body shape</b><small id="dSub">Pick your shape and build, and see this dress in 360° on a body like yours.</small></span>
+      <span class="go" id="dGo">Find my fit</span>
+    </button>
+
+    <button class="cta" id="add" type="button" disabled>Select a size</button>
+    <div class="toast" id="toast" role="status"></div>
+
+    <div class="desc" id="desc"></div>
+  </section>
+</main>
+<section class="more"><div class="label"><span>You may also like</span></div><a class="mcard" id="more"></a></section>
+
+<!-- ======================= Dopplr fit widget ======================= -->
+<div class="scrim" id="scrim">
+  <div class="fw" role="dialog" aria-modal="true" aria-labelledby="fwTitle">
+    <button class="close" id="close" type="button" aria-label="Close">×</button>
+    <div class="stage" id="stage" tabindex="0" aria-label="360° fit preview. Drag or use arrow keys to turn.">
+      <div class="view"><canvas id="cv" width="720" height="1280"></canvas></div>
+      <div class="loading" id="loading">Loading…</div>
+      <div class="tl"><span class="tag" id="stageTag">Pear</span>
+        <button class="pen" id="edit" type="button" aria-label="Edit shape, build and height" hidden><svg viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11.8 2.8l3.4 3.4L6.1 15.3H2.7v-3.4z"/><path d="M10.2 4.4l3.4 3.4"/></svg></button></div>
+      <span class="cue gone" id="cue" aria-hidden="true"><svg viewBox="0 0 38 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path class="al" d="M6 6 2 10l4 4M2 10h8"/><path class="ar" d="M32 6l4 4-4 4M36 10h-8"/>
+          <g class="hand"><path d="M17 17v-7.5a1.6 1.6 0 0 1 3.2 0V13M20.2 11.5a1.5 1.5 0 0 1 3 0V13M23.2 12a1.5 1.5 0 0 1 3 0v2.5c0 2.6-1.7 4.5-4.4 4.5h-1.3c-1.6 0-2.6-.6-3.5-1.8L14.6 15a1.4 1.4 0 0 1 2.2-1.7L17 13.6"/></g>
+        </svg>Swipe to drag</span>
+      <button class="playbtn" id="play" type="button" aria-label="Play rotation"></button>
+    </div>
+
+    <div class="panel">
+      <div class="brand"><i></i>Fit preview by Dopplr</div>
+      <div class="steps" aria-hidden="true"><span id="p1"></span><span id="p2"></span><span id="p3"></span><span id="p4"></span></div>
+
+      <!-- Step 1: shape -->
+      <div class="step" id="s1">
+        <h2 id="fwTitle">What’s your body shape?</h2>
+        <p class="sub">Tap a shape. The model changes so you can see the dress on a figure like yours.</p>
+        <div class="shapes" id="shapes"></div>
+        <div class="foot"><button class="cta" id="to2" type="button">Continue</button></div>
+      </div>
+
+      <!-- Step 2: build -->
+      <div class="step" id="s2">
+        <h2>What’s your build?</h2>
+        <p class="sub">Pick the one closest to you. The model changes as you tap.</p>
+        <div class="builds" id="builds"></div>
+        <div class="foot"><button class="back" id="back1" type="button">Back</button><button class="cta" id="to3" type="button">Continue</button></div>
+      </div>
+
+      <!-- Step 3: height -->
+      <div class="step" id="s3">
+        <h2>How tall are you?</h2>
+        <p class="sub">Pick the closest. The hem lands differently at each height.</p>
+        <div class="heights" id="hts"></div>
+        <div class="foot"><button class="back" id="back2" type="button">Back</button><button class="cta" id="toRes" type="button">See my fit</button></div>
+      </div>
+
+      <!-- Step 4: result -->
+      <div class="step" id="s4">
+        <h2>Your fit</h2>
+        <p class="sub" id="resSub"></p>
+        <div class="why" id="whyBox">
+          <p><b>Why it suits you</b><span id="whyTxt"></span></p>
+          <p><b>Where the hem lands</b><span id="hemTxt"></span></p>
+        </div>
+        <div class="note" id="note"></div>
+        <div class="foot"><button class="cta" id="pick" type="button">Back to product</button></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="ready.js"></script>
+<script>
+/* ---------- data ---------- */
+const PDP_SIZES=["XXS/4","XS/6","S/8","M/10","L/12","XL/14","XXL/16"];
+const PRODUCTS={
+  gwynne:{title:"Gwynne Draped Strapless Maxi",crumb:"Maxi Dresses",colour:"Flecked Spot",img:"img/",sheets:"s/",
+    price:'<span>₹8,750</span><s>₹12,500</s><span class="off">30% off</span>',model:"163 cm, in nude heels",
+    ready:["pear_10","pear_16","pear_22","hourglass_10","hourglass_16","hourglass_22","rectangle_10","rectangle_16","rectangle_22","apple_16","apple_22"],
+    desc:"A strapless gown with a spotted print, made for formal evenings.",
+    bullets:["Strapless bandeau neckline, softly draped bust and hips","Slim bodice with internal boning","Mermaid skirt with a full, flowy hem","Concealed side zip · Lined · Fitted silhouette"],
+    // result page: why it suits each shape, and where the hem lands at each height (in nude heels; catalog model 175 cm, grazing)
+    def:{shape:"rectangle",body:"22",h:"170"},   // model shown before she picks (user, Dec 2: rectangle, curvy, 5'7")
+    why:{pear:"The draped bandeau adds interest up top to balance fuller hips, and the mermaid skirt skims your hips and thighs before flaring out at the hem.",
+      hourglass:"The boned bodice and draped hip line follow your defined waist, and the mermaid flare echoes your balanced bust and hips.",
+      rectangle:"The draping across the bust and hips builds curves, and the mermaid flare at the hem adds shape to a straight frame.",
+      apple:"The gathered drape sits softly over your middle rather than clinging, and the strapless neckline draws the eye up to your shoulders and arms."},
+    hem:{"163":"At 5′3″–5′5″ the hem pools on the floor by about 10 cm, even in heels: plan to have it taken up, or wear higher heels.",
+      "170":"At 5′6″–5′8″ the hem grazes the floor, with the pointed toes of your heels peeking out.",
+      "178":"At 5′9″–5′11″ the hem ends at your ankle, with your heels showing completely."}},
+  elora:{title:"Elora Petite Crepe Shirt Dress",crumb:"Midi Dresses",colour:"Berry",img:"img/elora/",sheets:"s_elora/",
+    price:"<span>₹9,200</span>",model:"163 cm, barefoot",
+    ready:["pear_10","pear_16","pear_22","hourglass_10","hourglass_16","hourglass_22","rectangle_10","rectangle_16","rectangle_22","apple_16"],
+    desc:"A refined crepe midi with a cinched waist, for polished day-to-evening wear.",
+    bullets:["Shirt-style collar with a large button placket","Adjustable belt for a cinched waist","A-line skirt with a wide, flowy hem","Short sleeves · Concealed side zip · Lined · Regular fit"],
+    why:{pear:"The belt marks your waist and the A-line skirt skims over your hips and thighs, while the collar and buttons draw the eye up.",
+      hourglass:"The belt cinches your defined waist and the A-line skirt flares over your hips, so both curves stay in balance.",
+      rectangle:"The wide belt creates a waist and the A-line flare adds shape below it.",
+      apple:"The A-line skirt falls away from your middle without clinging, and the collar and button placket draw the eye up; wear the belt a little loose."},
+    hem:{"163":"At 5′3″–5′5″ the hem falls at mid-calf, about 18 cm above the floor.",
+      "170":"At 5′6″–5′8″ the hem falls at mid-calf, about 24 cm above the floor.",
+      "178":"At 5′9″–5′11″ the hem sits a little higher on the calf, about 30 cm above the floor."}}
+};
+const PID=(new URLSearchParams(location.search).get("p")==="elora")?"elora":"gwynne",P=PRODUCTS[PID];
+// ?embed=1 (dopplr.info playground): the fit viewer alone, full window, no store page, brand or catalog photos
+const EMBED=new URLSearchParams(location.search).has("embed");
+// Preview body -> store size (agreed mapping)
+const BODIES=["10","16","22"];
+const SHAPES=[
+  ["pear","Pear","Hips fuller than bust",[0.52,0.58,0.50,1.00,0.84]],
+  ["hourglass","Hourglass","Bust and hips balanced, defined waist",[0.94,0.96,0.44,0.96,0.80]],
+  ["rectangle","Rectangle","Bust, waist and hips similar",[0.78,0.78,0.74,0.78,0.74]],
+  ["apple","Apple","Fuller through the middle",[0.80,0.92,1.00,0.78,0.68]]
+];
+// Rendered turntables (apple has no size-10 body). Taller heights are listed in ready.js as <shape>_<build>_<cm>
+// ready.js is written by agent/ttagent.py publish (one entry per published turntable); P.ready is the fallback
+const READY=new Set((window.READY_BY_PRODUCT&&window.READY_BY_PRODUCT[PID])||P.ready);
+const MEAS={pear_10:"Bust 33.5″ · Waist 29″ · Hips 39.5″",pear_16:"Bust 39.5″ · Waist 35″ · Hips 45.5″",pear_22:"Bust 45.5″ · Waist 41″ · Hips 51.5″",
+  hourglass_10:"Bust 36.5″ · Waist 27″ · Hips 38″",hourglass_16:"Bust 42.5″ · Waist 33″ · Hips 44″",hourglass_22:"Bust 48.5″ · Waist 39″ · Hips 50″",
+  rectangle_10:"Bust 34.5″ · Waist 29.5″ · Hips 36″",rectangle_16:"Bust 40.5″ · Waist 35.5″ · Hips 42″",rectangle_22:"Bust 46.5″ · Waist 41.5″ · Hips 48″",
+  apple_16:"Bust 38.5″ · Waist 35.5″ · Hips 35″",apple_22:"Bust 44.5″ · Waist 41.5″ · Hips 41″"};
+
+// Height + weight -> body. Demo rule on BMI (the three bodies sit at roughly BMI 22, 29 and 36 at 163 cm).
+// Build options replace height + weight: slim / regular / curvy = the size 10 / 16 / 22 bodies
+const BUILDS={"10":["Slim","Slender frame"],"16":["Regular","Medium frame"],"22":["Curvy","Fuller frame"]};
+const BUILD_W={"10":0.78,"16":1,"22":1.22};
+function buildName(b){return BUILDS[b][0]}
+// Heights: the 163 cm bodies plus taller versions (turntable keys <shape>_<build>_<cm>; 163 has no suffix)
+// each turntable height stands for a range (user, Dec 2): 163 → 5′3″–5′5″, 170 → 5′6″–5′8″, 178 → 5′9″–5′11″
+const HEIGHTS=[["163","5′3″–5′5″"],["170","5′6″–5′8″"],["178","5′9″–5′11″"]];
+const H_CM={"163":"160–165 cm","170":"168–173 cm","178":"175–180 cm"};
+const HAS_HEIGHTS=[...READY].some(k=>k.split("_").length===3);
+function hName(h){return HEIGHTS.find(x=>x[0]===h)[1]}
+function kOf(sh,b,h){return sh+"_"+b+(h==="163"?"":"_"+h)}
+function hReady(sh,b,h){return READY.has(kOf(sh,b,h))}
+
+/* ---------- state ---------- */
+const DEF=P.def||{shape:"pear",body:"16",h:"163"};
+let shape=null,recBody=null,previewBody=DEF.body,pdpSize=null,step=1,height=DEF.h,previewH=DEF.h;
+const $=id=>document.getElementById(id);
+
+/* ---------- shape icons ---------- */
+function silhouette(w){ // widths at shoulder, bust, waist, hip, hem (0..1)
+  const ys=[10,22,36,50,92],cx=20,max=17;
+  // down the right side (shoulder -> hem), back up the left side (hem -> shoulder)
+  let d=`M${cx-3.5},4 Q${cx},0 ${cx+3.5},4 L${cx+3},${ys[0]-3} `;
+  w.forEach((v,i)=>{d+=`L${(cx+v*max).toFixed(1)},${ys[i]} `});
+  for(let i=w.length-1;i>=0;i--)d+=`L${(cx-w[i]*max).toFixed(1)},${ys[i]} `;
+  d+=`L${cx-3},${ys[0]-3} Z`;
+  return `<svg viewBox="0 0 40 96" aria-hidden="true"><path d="${d}" fill="#d9cfc7" stroke="#1b1b1b" stroke-width="1.2" stroke-linejoin="round"/></svg>`;
+}
+
+/* ---------- turntable ---------- */
+const N=60,cv=$("cv"),ctx=cv.getContext("2d"),stage=$("stage");let frame=0,sheets={},playing=false; // static by default: the shopper drags, or presses play
+function key(){return kOf(shape||DEF.shape,previewBody,previewH)}
+// the height preview follows the shopper's height when that turntable exists, else the 163 cm one
+function syncH(){if(!shape){previewH=DEF.h;return}previewH=(previewBody&&hReady(shape,previewBody,height))?height:"163"}
+function load(k){if(sheets[k])return sheets[k];const a=new Array(6).fill(null);sheets[k]=a;
+  for(let i=0;i<6;i++){const im=new Image();im.decoding="async";im.onload=()=>{a[i]=im;if(k===key())draw()};im.src=P.sheets+k+"_"+i+".webp"}return a}
+function draw(){const a=load(key());let f=((Math.round(frame)%N)+N)%N;
+  if(!a[Math.floor(f/10)]){const j=a.findIndex(x=>x);if(j<0){$("loading").hidden=false;return}f=j*10}
+  $("loading").hidden=true;const im=a[Math.floor(f/10)],i=f%10;
+  ctx.drawImage(im,(i%5)*720,Math.floor(i/5)*1280,720,1280,0,0,720,1280);
+}
+let dragged=false,last=performance.now(),drag=null;
+// intro (user, Dec 2): every time a NEW turntable loads (viewer opened, or shape/build/height changed) she turns one full
+// rotation at play speed, stops on the front, then "Swipe to drag" shows for 3 s. She stays still until play is pressed.
+const SPIN_FPS=N/6;let intro=null,introKey=null,cueT=null;
+function showCue(ms){clearTimeout(cueT);$("cue").classList.remove("gone");cueT=setTimeout(()=>$("cue").classList.add("gone"),ms)}
+function startIntro(){intro=matchMedia("(prefers-reduced-motion: reduce)").matches?null:{t0:null};frame=0;if(!intro)showCue(3000)}
+function hideCue(){clearTimeout(cueT);$("cue").classList.add("gone");if(intro){intro=null;frame=Math.round(frame);draw()}}
+function tick(t){const dt=t-last;last=t;const on=$("scrim").classList.contains("open");
+  if(on&&!drag){const k=key();if(k!==introKey){introKey=k;if(!playing)startIntro()}}
+  if(on&&intro&&!drag){const a=load(key());
+    if(a.every(Boolean)){if(intro.t0===null)intro.t0=t;const f=(t-intro.t0)/1000*SPIN_FPS;
+      if(f>=N){intro=null;frame=0;draw();showCue(3000)}else{frame=f;draw()}}}
+  else if(playing&&!drag&&on){frame=(frame+dt/1000*SPIN_FPS)%N;draw()}requestAnimationFrame(tick)}
+stage.addEventListener("pointerdown",e=>{if(e.target.closest("button"))return;hideCue();drag={x:e.clientX,f:frame};dragged=true;stage.classList.add("drag");stage.setPointerCapture(e.pointerId)});
+stage.addEventListener("pointermove",e=>{if(!drag)return;frame=drag.f-(e.clientX-drag.x)/(stage.clientWidth/N*1.4);draw()});
+const endDrag=()=>{drag=null;stage.classList.remove("drag")};stage.addEventListener("pointerup",endDrag);stage.addEventListener("pointercancel",endDrag);
+stage.addEventListener("keydown",e=>{if(e.key==="ArrowLeft"||e.key==="ArrowRight")hideCue();if(e.key==="ArrowLeft"){dragged=true;frame-=1;draw()}if(e.key==="ArrowRight"){dragged=true;frame+=1;draw()}});
+const ICON={play:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11l9.5-5.5z" fill="currentColor"/></svg>',
+  pause:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5h3v11H4zM9 2.5h3v11H9z" fill="currentColor"/></svg>'};
+function setPlay(on){playing=on;$("play").innerHTML=on?ICON.pause:ICON.play;$("play").setAttribute("aria-label",on?"Pause rotation":"Play rotation")}
+$("play").onclick=()=>{hideCue();setPlay(!playing)};setPlay(false);
+
+// nearest rendered body for a shape (prefer the next size up, then down)
+function nearest(sh,b){if(READY.has(sh+"_"+b))return b;const i=BODIES.indexOf(b);
+  for(const d of [1,-1,2,-2]){const c=BODIES[i+d];if(c&&READY.has(sh+"_"+c))return c}return null}
+function shapeName(s){return SHAPES.find(x=>x[0]===s)[1]}
+
+/* ---------- steps ---------- */
+// steps: 1 shape, 2 build, 3 height (only when this dress has height turntables), 4 result
+function go(n){if(n===3&&!HAS_HEIGHTS)n=4;step=n;const fw=document.querySelector(".fw");fw.classList.toggle("res",n===4);fw.classList.toggle("pick",n===2||n===3);$("p3").hidden=!HAS_HEIGHTS;
+  for(let i=1;i<=4;i++){$("s"+i).classList.toggle("on",i===n);$("p"+i).classList.toggle("on",i<=n)}
+  if(n===1)renderShapes();if(n===2)renderBuilds();if(n===3)renderHeights();if(n===4)renderResult();updStage()}
+function renderShapes(){const el=$("shapes");el.innerHTML="";
+  for(const [v,l,sub,w] of SHAPES){const b=document.createElement("button");b.type="button";b.className="shape";b.setAttribute("aria-pressed",v===shape);
+    b.innerHTML=silhouette(w)+`<span><b>${l}</b><small>${sub}</small></span>`;
+    b.onclick=()=>{shape=v;previewBody=nearest(v,recBody||DEF.body);syncH();renderShapes();updStage()};el.appendChild(b)}
+  $("to2").disabled=!shape;$("to2").textContent=shape?"Continue":"Choose a shape"}
+function updStage(){const tl=shape?[shapeName(shape)].concat(step>=2?[buildName(previewBody)]:[],step>=2&&HAS_HEIGHTS?[hName(previewH)]:[]):["Pick a shape"];
+  $("stageTag").innerHTML=tl.map(x=>`<span>${x}</span>`).join("");$("edit").hidden=step!==4;draw()}
+function renderHeights(){const el=$("hts");el.innerHTML="";const w=SHAPES.find(x=>x[0]===(shape||DEF.shape))[3];
+  for(const [h,l] of HEIGHTS){const btn=document.createElement("button");btn.type="button";btn.className="build";btn.setAttribute("aria-pressed",h===height);
+    const sv=silhouette(w.map(v=>Math.min(1.12,v*BUILD_W[recBody||DEF.body])));
+    btn.innerHTML=`<span class="hfig">${sv.replace("<svg ",`<svg style="height:${(+h/178*100).toFixed(1)}%" `)}</span><b>${l}</b><span class="cm">${H_CM[h]}</span>`;
+    btn.onclick=()=>{height=h;syncH();renderHeights();updStage()};el.appendChild(btn)}
+  $("toRes").disabled=!height}
+function renderBuilds(){const el=$("builds");el.innerHTML="";const w=SHAPES.find(x=>x[0]===(shape||DEF.shape))[3];
+  for(const b of BODIES){const btn=document.createElement("button");btn.type="button";btn.className="build";btn.setAttribute("aria-pressed",b===recBody);
+    btn.innerHTML=silhouette(w.map(v=>Math.min(1.12,v*BUILD_W[b])))+`<b>${BUILDS[b][0]}</b><small>${BUILDS[b][1]}</small>`;
+    btn.onclick=()=>{recBody=b;previewBody=nearest(shape,b);syncH();renderBuilds();updStage()};el.appendChild(btn)}
+  $("to3").disabled=!recBody;$("to3").textContent=recBody?(HAS_HEIGHTS?"Continue":"See my fit"):"Choose a build"}
+
+function renderResult(){
+  $("resSub").textContent="Drag the model to turn her. To change your shape, build or height, tap Edit.";
+  const notes=[];
+  if(previewBody!==recBody)notes.push(READY.has(shape+"_"+recBody)?"You’re previewing a different build from yours.":`The ${buildName(recBody).toLowerCase()} preview for this shape is still being made, so you’re seeing the closest build.`);
+  if(HAS_HEIGHTS&&previewH!==height)notes.push(hReady(shape,previewBody,height)?"You’re previewing a different height from yours.":`The ${hName(height)} preview for this body is still being made, so you’re seeing ${hName(previewH)}.`);
+  $("note").textContent=notes.join(" ");
+  $("whyTxt").textContent=(P.why&&P.why[shape])||"";
+  $("hemTxt").textContent=(P.hem&&P.hem[previewH])||"";
+  $("whyBox").hidden=!$("whyTxt").textContent&&!$("hemTxt").textContent;
+  updStage()}
+$("to2").onclick=()=>{if(shape)go(2)};
+$("back1").onclick=()=>go(1);$("edit").onclick=()=>go(1);
+function finish(){if(!recBody)return;previewBody=nearest(shape,recBody);syncH();saveFit();markCard();go(4)}
+$("to3").onclick=()=>{if(!recBody)return;HAS_HEIGHTS?go(3):finish()};
+$("back2").onclick=()=>go(2);$("toRes").onclick=finish;
+
+/* ---------- PDP ---------- */
+function renderPdp(){const el=$("pdpSizes");el.innerHTML="";
+  for(const s of PDP_SIZES){const b=document.createElement("button");b.type="button";b.className="size";b.textContent=s;b.setAttribute("aria-pressed",s===pdpSize);
+    b.onclick=()=>{pdpSize=s;renderPdp()};el.appendChild(b)}
+  $("sizeLabel").textContent=pdpSize||"select";$("add").disabled=!pdpSize;$("add").textContent=pdpSize?"Add to bag":"Select a size"}
+$("add").onclick=()=>{$("bagn").textContent=+$("bagn").textContent+1;$("toast").textContent=`Added ${P.title.split(" ")[0]} in ${pdpSize} to your bag (demo).`};
+function markCard(){$("dTitle").innerHTML=`Your fit: <span class="res">${shapeName(shape)} · ${buildName(recBody)}${HAS_HEIGHTS?" · "+hName(height):""}</span>`;
+  $("dSub").textContent="Tap to see this dress on your body again in 360°.";$("dGo").textContent="View fit"}
+$("pick").onclick=()=>{markCard();close()};
+
+/* ---------- open / close ---------- */
+let opener=null;
+function open(){opener=document.activeElement;$("scrim").classList.add("open");document.body.style.overflow="hidden";
+  go(recBody&&shape?4:1);updStage();frame=0;introKey=null;$("close").focus()}
+function close(){$("scrim").classList.remove("open");setPlay(false);document.body.style.overflow="";opener&&opener.focus()}
+$("openFit").onclick=open;$("close").onclick=close;
+$("scrim").addEventListener("click",e=>{if(!EMBED&&e.target===$("scrim"))close()});
+document.addEventListener("keydown",e=>{if(!EMBED&&e.key==="Escape"&&$("scrim").classList.contains("open"))close()});
+
+// entry-card thumbnail: first frame of the pear 16 turntable
+(function(){const im=new Image();im.onload=()=>{const c=document.createElement("canvas");c.width=144;c.height=256;c.getContext("2d").drawImage(im,0,0,720,1280,0,0,144,256);
+  $("dthumb").style.backgroundImage=`url(${c.toDataURL("image/jpeg",.8)})`};im.src=P.sheets+kOf(DEF.shape,DEF.body,DEF.h)+"_0.webp"})();
+
+(function fill(){if(EMBED){document.title="Dopplr fit playground";return}
+  document.title=P.title+" – Demo PDP";$("crumb").textContent="Home / Dresses / "+P.crumb+" / "+P.title;$("ttl").textContent=P.title;
+  $("gal").innerHTML=["F","S","B","D","C"].map((k,i)=>`<img src="${P.img}${k}.jpg" alt="${P.title}, ${["front","three-quarter","back","detail","fabric close-up"][i]}">`).join("");
+  $("price").innerHTML=P.price;$("col").textContent="Colour: "+P.colour;$("sw").style.backgroundImage=`url(${P.img}C.jpg)`;$("sw").setAttribute("aria-label",P.colour);
+  $("desc").innerHTML=P.desc+"<ul>"+P.bullets.map(b=>"<li>"+b+"</li>").join("")+"</ul>";
+  $("lk-"+PID).setAttribute("aria-current","page");
+  const oid=PID==="elora"?"gwynne":"elora",O=PRODUCTS[oid];$("more").href="?p="+oid;
+  $("more").innerHTML=`<img src="${O.img}F.jpg" alt=""><span><b>${O.title}</b><small>${O.colour} · See it on your body shape</small></span>`;
+})();
+// carry the shopper's answers to the other product page (per-viewer convenience only)
+function saveFit(){try{sessionStorage.setItem("dopplrFit",JSON.stringify({shape,build:recBody,height}))}catch(e){}}
+(function restore(){try{const f=JSON.parse(sessionStorage.getItem("dopplrFit")||"null");
+  if(f&&f.shape&&BUILDS[f.build]){shape=f.shape;recBody=f.build;previewBody=nearest(shape,recBody);
+    if(f.height&&HEIGHTS.some(x=>x[0]===f.height))height=f.height;syncH();
+    markCard()}}catch(e){}})();
+renderPdp();load(key());requestAnimationFrame(tick);
+if(EMBED){document.body.classList.add("embed");open();$("pick").textContent="Try another body";$("pick").onclick=()=>go(1)}
+</script>
+</body>
+</html>

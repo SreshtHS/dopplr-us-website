@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dopplr for studios - Add try-on to every catalog shoot</title>
+<meta name="description" content="For e-commerce photo studios: turn the catalog photos you already shoot into a 360° try-on on your client’s product page. A new line on every quote, no 3D and no extra shoot day." />
+<link rel="canonical" href="https://dopplr.info/studios" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Dopplr" />
+<meta property="og:title" content="Dopplr for studios" />
+<meta property="og:description" content="For e-commerce photo studios: turn the catalog photos you already shoot into a 360° try-on on your client’s product page. A new line on every quote, no 3D and no extra shoot day." />
+<meta property="og:url" content="https://dopplr.info/studios" />
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "WebPage", "url": "https://dopplr.info/studios", "name": "Dopplr for studios", "isPartOf": {"@id": "https://dopplr.info/#website"}}
+</script>
+<link rel="icon" href="public/assets/logos/dopplr-mark.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+<script>document.documentElement.classList.add('js');</script>
+<link rel="stylesheet" href="public/css/site.css" />
+<style>
+/* Partner pages (Dec 2026): studios and platform partners. Shared chrome from site.css; tokens only. */
+.hero { padding-block: var(--space-xl) var(--space-2xl); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: center; }
+.hero h1 { font-size: var(--text-display-s); max-width: 15ch; }
+.hero h1 em { font-style: normal; color: var(--color-accent-text); }
+.hero .subhead { margin-top: var(--space-lg); max-width: 48ch; }
+.hero .cta-row { margin-top: var(--space-xl); }
+.trio { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-sm); align-items: end; }
+.trio figure { margin: 0; }
+.trio img { width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border-radius: var(--radius-media); background: var(--color-paper-3); }
+.trio figure:nth-child(2) img { aspect-ratio: 9 / 17.5; }
+.trio figcaption { margin-top: var(--space-xs); font-size: var(--text-sm); color: var(--color-ink-2); }
+.trio-cap { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+.flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); counter-reset: flow; }
+.flow > li { counter-increment: flow; padding-top: var(--space-lg); border-top: 1px solid var(--color-ink); }
+.flow > li::before { content: counter(flow); display: block; margin-bottom: var(--space-lg); font: var(--display-weight) var(--text-display-s)/1 var(--font-display); letter-spacing: -0.04em; color: var(--color-accent-text); }
+.flow h3 { font-size: var(--text-title); }
+.flow p { margin-top: var(--space-sm); color: var(--color-ink-2); max-width: 42ch; }
+.gets { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap-columns); border-top: 1px solid var(--color-rule-2); }
+.gets li { padding: var(--space-xl) 0; border-bottom: 1px solid var(--color-rule-2); }
+.gets h3 { font-size: var(--text-title); }
+.gets p { margin-top: var(--space-xs); color: var(--color-ink-2); max-width: 48ch; }
+.models { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); }
+.model { padding: var(--space-xl); border-radius: var(--radius-card); background: var(--color-paper); border: 1px solid var(--color-rule-2); }
+.model h3 { font-size: var(--text-section); line-height: 1.05; letter-spacing: var(--tracking-display); }
+.model .who { margin-top: var(--space-sm); font-weight: var(--weight-mid); color: var(--color-accent-text); }
+.model ul { list-style: none; margin: var(--space-lg) 0 0; padding: 0; border-top: 1px solid var(--color-rule-2); }
+.model li { display: flex; gap: var(--space-sm); padding: var(--space-sm) 0; border-bottom: 1px solid var(--color-rule-2); color: var(--color-ink-2); }
+.model li svg { flex: none; margin-top: 3px; color: var(--color-accent-text); }
+.note { margin-top: var(--space-xl); max-width: 62ch; color: var(--color-ink-2); }
+.cats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap-columns); }
+.cats li { padding-top: var(--space-lg); border-top: 1px solid var(--color-ink); }
+.cats h3 { font-size: var(--text-title); }
+.cats p { margin-top: var(--space-sm); color: var(--color-ink-2); }
+.stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); margin-top: var(--space-xl); }
+.stat b { display: block; font: var(--display-weight) var(--text-section)/1 var(--font-display); letter-spacing: var(--tracking-display); }
+.stat span { display: block; margin-top: var(--space-xs); color: var(--color-ink-2); max-width: 30ch; }
+.stat small { display: block; margin-top: var(--space-2xs); font-size: var(--text-xs); color: var(--color-muted); }
+@media (max-width: 60rem) {
+  .hero-grid, .models { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); }
+  .flow, .gets, .stats { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-xl); }
+  .cats { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-xl); }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<header>
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="index.html" aria-label="Dopplr home"><img src="public/assets/logos/dopplr-mark.png" alt="" width="54" height="42" />dopplr</a>
+    <div class="nav-links" id="nav-links">
+      <a href="dresswear.html">Dresswear</a>
+      <a href="innerwear.html">Innerwear</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="results-enamor.html">Results</a>
+      <a href="faq.html">FAQ</a>
+      <a class="m-only" href="https://calendar.app.google/67bdHT71dR5V6fka7" target="_blank" rel="noopener">Book a demo</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="https://calendar.app.google/67bdHT71dR5V6fka7" target="_blank" rel="noopener">Book a demo</a>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </nav>
+</header>
+
+
+<main id="top">
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Add try-on to every <em>catalog shoot</em> you deliver.</h1>
+        <p class="subhead">You already shoot every dress from the front, the back and the side. Dopplr turns those photos into a 360° try-on on your client’s product page. You add a new line to every quote, and the brand sells more of what you shot.</p>
+        <div class="cta-row">
+          <a class="btn btn-accent" href="https://calendar.app.google/67bdHT71dR5V6fka7" target="_blank" rel="noopener">Become a partner studio</a>
+          <a class="btn btn-ghost" href="dresswear.html#viewer">See what shoppers get</a>
+        </div>
+        <ul class="support"><li>No 3D files.</li><li>No new kit.</li><li>No extra shoot day.</li></ul>
+      </div>
+      <div>
+        <div class="trio">
+          <figure><img src="public/assets/dress2/pear_16_170.webp" alt="The strapless maxi on a pear-shaped body" width="540" height="960" /><figcaption>Pear</figcaption></figure>
+          <figure><img src="public/assets/dress2/hourglass_16_170.webp" alt="The strapless maxi on an hourglass-shaped body" width="540" height="960" /><figcaption>Hourglass</figcaption></figure>
+          <figure><img src="public/assets/dress2/apple_16_170.webp" alt="The strapless maxi on an apple-shaped body" width="540" height="960" /><figcaption>Apple</figcaption></figure>
+        </div>
+        <p class="trio-cap">One dress, on three body shapes, built from the catalog photos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-band" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Your shoot, worn by every shopper.</h2>
+        <p>Nothing changes on set. The work you already deliver becomes the input.</p>
+      </div>
+      <ol class="flow">
+        <li><h3>Shoot as you do today</h3><p>Front, back and side of each dress on model, with the model’s height and the size she is wearing. Your lighting, your styling, your retouching.</p></li>
+        <li><h3>Send us the selects</h3><p>The same finals you deliver to the brand, plus its size and length charts. We build each dress on every body shape and height.</p></li>
+        <li><h3>The brand goes live</h3><p>A 360° try-on on every dress page, on Shopify or any other store. We handle setup and support with the brand.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="gets">
+    <div class="wrap">
+      <div class="section-head"><h2>What your studio gets.</h2></div>
+      <ul class="gets">
+        <li><h3>A new line on every quote</h3><p>Try-on sold alongside the shoot, with a partner margin on every SKU you bring.</p></li>
+        <li><h3>A reason to win the next shoot</h3><p>Show brands their dresses on every body shape and height, not just on one model. Few studios can offer that today.</p></li>
+        <li><h3>Nothing new to learn</h3><p>No 3D software, no scanning rig, no extra day on set. We do the build; your team keeps shooting.</p></li>
+        <li><h3>Brands sent your way</h3><p>When a brand asks us where to shoot, we introduce our partner studios in their market first.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="models">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Two ways to work with us.</h2>
+        <p>Pick per client. Many studios refer some brands and resell to others.</p>
+      </div>
+      <div class="models">
+        <div class="model">
+          <h3>Refer</h3>
+          <p class="who">You introduce, we sell.</p>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>You introduce the brand; we run the demo and the contract</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>You earn a referral fee on every SKU the brand puts live</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No billing or support on your side</span></li>
+          </ul>
+        </div>
+        <div class="model">
+          <h3>Resell</h3>
+          <p class="who">You quote it, we deliver it.</p>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Add try-on to your quote at a partner price and keep the margin</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>One invoice for the brand: the shoot and the try-on together</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>We build, host and support it behind you</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="note">Brands pay $50 per SKU, one time, on a 3-month trial with no platform fee. Partner terms are shared on the call. <a href="pricing.html">See brand pricing</a>.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <div class="contact-inner">
+          <div>
+            <h2>Become a partner studio.</h2>
+            <p>Shoot dresses or occasionwear for e-commerce brands? Book a 20-minute call and we’ll show you a dress you shot, on every body shape.</p>
+          </div>
+          <dl class="cmeta">
+            <div class="row"><dt class="k">US support and sales</dt><dd class="v">Monday to Friday, 9:00am to 6:00pm ET</dd></div>
+            <div class="row"><dt class="k">Email</dt><dd class="v"><a href="mailto:sresht@highstreet3d.co">sresht@highstreet3d.co</a></dd></div>
+            <div class="row"><dt class="k">Presence</dt><dd class="v">US HQ, Edison, NJ</dd></div>
+            <div class="cbook"><a class="btn btn-accent" href="https://calendar.app.google/67bdHT71dR5V6fka7" target="_blank" rel="noopener">Book a call</a></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="index.html" aria-label="Dopplr home"><img src="public/assets/logos/dopplr-mark.png" alt="" width="54" height="42" />dopplr</a>
+      <p>Category-specific try-on for innerwear and dresswear: measurements only, no photos, no camera.</p>
+      <div class="foot-backers">
+        <img src="public/assets/logos/cornerstone.png" alt="Cornerstone Ventures" width="1200" height="600" loading="lazy" />
+        <img src="public/assets/logos/batvc.jpg" alt="BAT VC" width="200" height="200" loading="lazy" />
+        <img src="public/assets/logos/flipkart.svg" alt="Flipkart Ventures" width="1200" height="800" loading="lazy" />
+        <img src="public/assets/logos/fef.png" alt="Fashion Entrepreneur Fund" width="300" height="168" loading="lazy" />
+      </div>
+    </div>
+    <div class="foot-col">
+      <h3 class="fh">Categories</h3>
+      <a href="dresswear.html">Dresswear</a>
+      <a href="innerwear.html">Innerwear</a>
+      <a href="compare.html">Dopplr vs AI try-on</a>
+    </div>
+    <div class="foot-col">
+      <h3 class="fh">Company</h3>
+      <a href="how-it-works.html">How it works</a>
+      <a href="results-enamor.html">Results: Enamor</a>
+      <a href="faq.html">FAQ</a>
+      <a href="security.html">Security &amp; Privacy</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="studios.html">For studios</a>
+      <a href="partners.html">Partners</a>
+    </div>
+    <div class="foot-col">
+      <h3 class="fh">Get started</h3>
+      <a href="how-it-works.html">How it works</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="https://calendar.app.google/67bdHT71dR5V6fka7" target="_blank" rel="noopener">Book a demo</a>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <span>Highstreet 3D, Inc., a Delaware C-Corp. US HQ Edison, NJ, and Bengaluru, IN.</span>
+    <span>© 2026 Dopplr</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var tg=document.querySelector(".nav-toggle"), links=document.getElementById("nav-links");
+  if(tg&&links) tg.addEventListener("click",function(){ var o=links.classList.toggle("open"); tg.setAttribute("aria-expanded",String(o)); });
+})();
+</script>
+<script src="public/js/site.js" defer></script>
+</body>
+</html>
