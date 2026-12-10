@@ -57,7 +57,7 @@
 .cat-fig { position: relative; margin: 0; aspect-ratio: 16 / 10; border-radius: var(--radius-media); overflow: hidden; background: var(--color-paper-3); }
 .cat-fig > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; }
 .cat-fig--set { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2xs); background: var(--color-paper-2); }
-.cat-fig--set > img { position: static; inset: auto; width: 100%; height: 100%; min-width: 0; object-fit: cover; object-position: 50% 0%; }
+.cat-fig--set > img { position: static; inset: auto; width: 100%; height: 100%; min-width: 0; object-fit: cover; object-position: 50% 100%; }
 .cat-fig figcaption { position: absolute; left: var(--space-md); bottom: var(--space-md); z-index: 2; padding: var(--space-2xs) var(--space-sm); border-radius: 8px; background: var(--color-paper); color: var(--color-ink); font-size: var(--text-sm); }
 .cat h2 { font-size: var(--text-title); max-width: 24ch; }
 .cat h2 { font-size: clamp(1.5rem, 1.2vw + 1rem, 2.25rem); }
@@ -127,7 +127,7 @@
     <div class="wrap home-hero__grid">
       <div>
         <h1>Show every shopper how it fits her, before she buys.</h1>
-        <p class="subhead">Dopplr puts your dress or bra on her own body shape and size, right on the product page, from a few measurements she already knows. At Enamor, first-time buyers who used it converted 19% more than those who didn’t.</p>
+        <p class="subhead">Dopplr puts your dress or bra on her own body shape and size, right on the product page, from a few measurements she already knows. At Enamor, first-time buyers converted 19% more because of our experience.</p>
         <div class="cta-row">
           <a class="btn btn-accent" href="https://calendar.app.google/67bdHT71dR5V6fka7" target="_blank" rel="noopener">Book a demo</a>
           <a class="btn btn-ghost" href="#categories">See it on a dress or a bra</a>
@@ -145,8 +145,8 @@
       </div>
       <figure class="home-hero__visual">
         <figure class="frame">
-          <div class="frame__img"><img src="public/assets/dress/thumbs/rectangle_small_150.webp" alt="A tiered floral midi dress rendered on a 150 cm body" width="540" height="960" style="object-position: 50% 10%" /></div>
-          <figcaption><span class="status">Dresswear.</span> Early access. <span class="measure">150 cm</span> body.</figcaption>
+          <div class="frame__img"><img src="public/assets/dress2/fleur_hero.webp" alt="A cape-shoulder maxi dress in chocolate brown, turning on a Dopplr body" width="720" height="1280" style="object-position: 50% 10%" /></div>
+          <figcaption><span class="status">Dresswear.</span> Early access. <span class="measure">360°</span> turn.</figcaption>
         </figure>
         <figure class="frame">
           <div class="frame__img"><img src="public/assets/turntable/mi10_card.webp" alt="A Jockey sports bra rendered on a round 34C body" width="960" height="540" fetchpriority="high" style="object-position: 50% 40%" /></div>
@@ -160,21 +160,21 @@
     <div class="wrap cats__grid">
       <a class="cat" href="dresswear.html">
         <figure class="cat-fig cat-fig--set">
-          <img src="public/assets/dress/thumbs/rectangle_small_150.webp" alt="A tiered floral midi dress rendered on a 150 cm body" width="540" height="960" loading="lazy" />
-          <img src="public/assets/dress/thumbs/spoon_small_166.webp" alt="The same dress on a 166 cm body" width="540" height="960" loading="lazy" />
-          <img src="public/assets/dress/thumbs/triangle_large_174.webp" alt="The same dress on a 174 cm body" width="540" height="960" loading="lazy" />
+          <img src="public/assets/dress2/hourglass_16_163.webp" alt="A strapless maxi on a 163 cm body: the hem pools on the floor" width="540" height="960" loading="lazy" />
+          <img src="public/assets/dress2/hourglass_16_170.webp" alt="The same dress on a 170 cm body: the hem grazes the floor" width="540" height="960" loading="lazy" />
+          <img src="public/assets/dress2/hourglass_16_178.webp" alt="The same dress on a 178 cm body: the hem ends at the ankle" width="540" height="960" loading="lazy" />
           <figcaption>Dresswear, early access</figcaption>
         </figure>
         <h2>“Where will the hem land on me?”</h2>
-        <p>A dress is shot on one model at one height. Dopplr renders the same dress on her body shape and at her height, so she sees whether it’s a midi or a maxi on her, where the waist seam sits and how the tiers fall over her hips.</p>
+        <p>A dress is shot on one model at one height. Dopplr renders the same dress on her body shape and at her height, so she sees whether the hem pools, grazes the floor or ends at her ankle, and how the cut sits on her shape.</p>
         <ul class="cat-asks">
-          <li>Hem position by height, 150 to 174 cm</li>
-          <li>Waist seam and neckline by body shape</li>
-          <li>Drape and tiers on her hips</li>
+          <li>Hem position by height, 163 to 178 cm</li>
+          <li>Bodice and flare by body shape</li>
+          <li>How it drapes on her hips</li>
           <li>Who it suits, written as product data AI chat can find</li>
         </ul>
         <div class="cat-foot">
-          <span class="cat-trust">Try it: four shapes, four heights</span>
+          <span class="cat-trust">Try it: four shapes, three heights</span>
           <span class="cat-go">See the hem demo</span>
         </div>
       </a>
