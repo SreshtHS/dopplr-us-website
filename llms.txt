@@ -6,7 +6,7 @@ Dopplr (by Highstreet 3D, Inc.) is a privacy-first alternative to image-based vi
 
 ## Key facts
 - Category: fit intelligence / fit technology for ecommerce; a virtual try-on alternative and size-recommendation alternative for innerwear and dresswear
-- Built for: innerwear (minimiser, sports and everyday bras), live; dresswear (360° try-on: the shopper picks her shape, build and height and sees the dress on a body like hers, with why it suits her shape and where the hem lands), early access
+- Built for: innerwear (minimiser, sports and everyday bras), live; dresswear (360° try-on: the shopper picks her shape, build and height and sees the dress on a body like hers, with why it suits her shape and where the hem lands; Dopplr also writes who each dress suits, where the hem lands at each height and what it is for as structured product data on top of size and fit, so dresses can be recommended in AI chat conversations that start from the shopper describing herself and the occasion), early access
 - Pricing: $50 per SKU one time (minimum 20 SKUs) plus a platform fee of $500/month or $5,000/year. The first 3 months of the platform are free; walk away within 3 months and pay only for the SKUs put live. Needs only the catalog photos and size charts SKUs; no 3D files
 - How it works: models garment construction (band, cup, wire, coverage, fabric behavior) together with a shopper's measurements and bust shape to produce a personalized fit answer on the product page
 - Privacy: no photos, no camera, no biometric data; measurements only

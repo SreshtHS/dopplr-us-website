@@ -115,6 +115,25 @@
 .price p { margin-top: var(--space-sm); color: var(--color-ink-2); }
 .price .cta-row { margin-top: var(--space-lg); }
 @media (max-width: 60rem) { .start-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* found in AI chat: the shopper's question and what Dopplr writes for each dress */
+.ai { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: var(--space-3xl); align-items: start; }
+.ai-chat { display: grid; gap: var(--space-md); }
+.bubble { padding: var(--space-md) var(--space-lg); border-radius: 22px; max-width: 34ch; line-height: 1.45; }
+.bubble.me { justify-self: end; background: var(--color-ink); color: var(--color-paper); border-bottom-right-radius: 6px; }
+.bubble.bot { background: var(--color-paper); border: 1px solid var(--color-rule-2); border-bottom-left-radius: 6px; color: var(--color-ink-2); }
+.bubble.bot b { color: var(--color-ink); font-weight: var(--weight-mid); }
+.ai-label { font-size: var(--text-xs); color: var(--color-muted); letter-spacing: .04em; text-transform: uppercase; }
+.meta { border-radius: var(--radius-card); background: var(--color-paper); border: 1px solid var(--color-rule-2); padding: var(--space-xl); }
+.meta h3 { font-size: var(--text-title); }
+.meta .sub { margin-top: var(--space-xs); color: var(--color-ink-2); }
+.meta dl { margin: var(--space-lg) 0 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); border-top: 1px solid var(--color-rule-2); }
+.meta dt, .meta dd { margin: 0; padding: var(--space-sm) 0; border-bottom: 1px solid var(--color-rule-2); }
+.meta dt { padding-right: var(--space-lg); font-weight: var(--weight-mid); color: var(--color-ink); }
+.meta dd { color: var(--color-ink-2); }
+.meta .on-top { margin-top: var(--space-md); font-size: var(--text-sm); color: var(--color-muted); }
+.ai-foot { margin-top: var(--space-2xl); max-width: 62ch; font-size: var(--text-lead); color: var(--color-ink); }
+@media (max-width: 60rem) { .ai { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xl); } .meta dl { grid-template-columns: minmax(0, 1fr); } .meta dt { border-bottom: 0; padding-bottom: 0; } }
 </style>
 </head>
 <body>
@@ -248,6 +267,35 @@
           </button>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section-band" id="found">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Found where she starts: in the chat.</h2>
+        <p>More shoppers now start in ChatGPT, not a search bar, and they start by describing themselves. The AI recommends the dresses whose pages can answer that.</p>
+      </div>
+      <div class="ai">
+        <div class="ai-chat" aria-label="An example shopper conversation with an AI assistant">
+          <p class="ai-label">How she shops now</p>
+          <p class="bubble me">I’m 160 cm, pear-shaped, and need a dress for a beach wedding in March.</p>
+          <p class="bubble bot">For a pear shape at 160 cm, look for a fitted bodice with a skirt that flares from the hip, at a length that won’t drag in sand. <b>This one suits pear shapes, and at 160 cm the hem lands just above the ankle…</b></p>
+          <p class="ai-label">It can only say that if the dress page says it.</p>
+        </div>
+        <div class="meta">
+          <h3>Dopplr shows it, and writes it down.</h3>
+          <p class="sub">For every dress, on top of your size and fit data:</p>
+          <dl>
+            <dt>Who it suits</dt><dd>Which body shapes and builds the cut works for, and why</dd>
+            <dt>Where the hem lands</dt><dd>At every height: pools, grazes the floor, ends at the ankle</dd>
+            <dt>What it’s for</dt><dd>The occasions, seasons and settings it is right for</dd>
+            <dt>How it looks on her</dt><dd>360° personalised catalog images on bodies, heights and sizes like hers</dd>
+          </dl>
+          <p class="on-top">Written as structured product data on your pages, so AI assistants and search can read it.</p>
+        </div>
+      </div>
+      <p class="ai-foot">The same page gives her confidence on your site and gets your dresses discovered before she arrives.</p>
     </div>
   </section>
 
