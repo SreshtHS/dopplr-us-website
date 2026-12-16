@@ -420,17 +420,25 @@ Two shoppers who wear the same size can have different body shapes, and a dress 
 
 A size is a set of measurements. A shape is how those measurements are distributed: fuller at the hip (pear), balanced with a defined waist (hourglass), straight through the waist (rectangle) or fuller through the middle (apple). The catalog shows a dress on one model, so it shows one of those answers.
 
-On one strapless maxi, in one size, this is what changes:
+Below: one sequin mini at one height, 5'7" (170 cm), on the four shapes in a regular build.
 
-- Pear: the flare starts lower
+PearThe skirt flares over the hip
 
-- Hourglass: the dress follows the waist
+HourglassFollows the waist
 
-- Rectangle: the drape adds shape
+RectangleFalls straight from bust to hem
 
-- Apple: there is ease over the middle
+AppleSkims the middle
 
-You can turn all four side by side on the dresswear page.
+Build changes it again. Below: the same mini on an apple shape in a slim, a regular and a curvy build.
+
+SlimApple shape, slim build
+
+RegularApple shape, regular build
+
+CurvyApple shape, curvy build
+
+You can turn the shapes side by side on the dresswear page.
 
 ### Five ways to show a dress across body shapes.
 

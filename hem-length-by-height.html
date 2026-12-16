@@ -48,6 +48,8 @@
 .heights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); max-width: 60rem; margin: var(--space-lg) 0 0; }
 .heights figure { margin: 0; }
 .heights + .prose { margin-top: var(--space-2xl); }
+.heights.four { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: none; }
+@media (max-width: 60rem) { .heights.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .heights img { width: 100%; height: auto; border-radius: var(--radius-card); display: block; }
 .heights figcaption { margin-top: var(--space-sm); color: var(--color-ink-2); }
 .heights figcaption strong { display: block; color: var(--color-ink); }

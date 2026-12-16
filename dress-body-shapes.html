@@ -48,6 +48,8 @@
 .heights { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap-columns); max-width: 60rem; margin: var(--space-lg) 0 0; }
 .heights figure { margin: 0; }
 .heights + .prose { margin-top: var(--space-2xl); }
+.heights.four { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: none; }
+@media (max-width: 60rem) { .heights.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .heights img { width: 100%; height: auto; border-radius: var(--radius-card); display: block; }
 .heights figcaption { margin-top: var(--space-sm); color: var(--color-ink-2); }
 .heights figcaption strong { display: block; color: var(--color-ink); }
@@ -109,14 +111,24 @@
       <div class="section-head"><h2>Same size, different dress.</h2></div>
       <div class="prose">
         <p>A size is a set of measurements. A shape is how those measurements are distributed: fuller at the hip (pear), balanced with a defined waist (hourglass), straight through the waist (rectangle) or fuller through the middle (apple). The catalog shows a dress on one model, so it shows one of those answers.</p>
-        <p>On one strapless maxi, in one size, this is what changes:</p>
-        <ul>
-          <li><strong>Pear:</strong> the flare starts lower</li>
-          <li><strong>Hourglass:</strong> the dress follows the waist</li>
-          <li><strong>Rectangle:</strong> the drape adds shape</li>
-          <li><strong>Apple:</strong> there is ease over the middle</li>
-        </ul>
-        <p>You can <a href="dresswear.html">turn all four side by side on the dresswear page</a>.</p>
+        <p>Below: one sequin mini at one height, 5'7" (170 cm), on the four shapes in a regular build.</p>
+      </div>
+      <div class="heights four">
+        <figure><img src="public/assets/dress2/mini_pear_16_170.webp" alt="Black sequin mini dress on a pear-shaped body: the skirt flares over the hip" width="540" height="960" loading="lazy" /><figcaption><strong>Pear</strong>The skirt flares over the hip</figcaption></figure>
+        <figure><img src="public/assets/dress2/mini_hourglass_16_170.webp" alt="The same sequin mini dress on an hourglass body: it follows the waist" width="540" height="960" loading="lazy" /><figcaption><strong>Hourglass</strong>Follows the waist</figcaption></figure>
+        <figure><img src="public/assets/dress2/mini_rectangle_16_170.webp" alt="The same sequin mini dress on a rectangle body: it falls straight from bust to hem" width="540" height="960" loading="lazy" /><figcaption><strong>Rectangle</strong>Falls straight from bust to hem</figcaption></figure>
+        <figure><img src="public/assets/dress2/mini_apple_16_170.webp" alt="The same sequin mini dress on an apple-shaped body: it skims the middle" width="540" height="960" loading="lazy" /><figcaption><strong>Apple</strong>Skims the middle</figcaption></figure>
+      </div>
+      <div class="prose">
+        <p>Build changes it again. Below: the same mini on an apple shape in a slim, a regular and a curvy build.</p>
+      </div>
+      <div class="heights">
+        <figure><img src="public/assets/dress2/mini_apple_10_170.webp" alt="Black sequin mini dress on a slim apple-shaped body" width="540" height="960" loading="lazy" /><figcaption><strong>Slim</strong>Apple shape, slim build</figcaption></figure>
+        <figure><img src="public/assets/dress2/mini_apple_16_170.webp" alt="The same sequin mini dress on a regular apple-shaped body" width="540" height="960" loading="lazy" /><figcaption><strong>Regular</strong>Apple shape, regular build</figcaption></figure>
+        <figure><img src="public/assets/dress2/mini_apple_22_170.webp" alt="The same sequin mini dress on a curvy apple-shaped body" width="540" height="960" loading="lazy" /><figcaption><strong>Curvy</strong>Apple shape, curvy build</figcaption></figure>
+      </div>
+      <div class="prose">
+        <p>You can <a href="dresswear.html">turn the shapes side by side on the dresswear page</a>.</p>
       </div>
     </div>
   </section>
