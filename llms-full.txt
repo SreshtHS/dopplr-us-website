@@ -1,0 +1,1458 @@
+# Dopplr: full site text
+
+> The text of every public page on https://dopplr.digital, for AI assistants and crawlers. Dopplr is try-on software for fashion product pages, by Highstreet 3D, Inc. Updated 2026-12-16.
+
+
+---
+
+Source: https://dopplr.digital/
+## Show every shopper how it fits her, before she buys.
+
+Dopplr puts your dress or bra on her own body shape and size, right on the product page, from a few measurements she already knows. At Enamor, first-time buyers converted 19% more because of our experience.
+
+Book a demo
+See it on a dress or a bra
+
+- Try-on for dresswear and innerwear brands.
+
+- Live on Shopify.
+
+- No photos, no camera.
+
+- Measurements only.
+
+Live with
+
+Backed by
+
+Dresswear. Early access. 360° turn.
+
+Innerwear. Live. Round 34C body.
+
+Dresswear, early access
+
+### “Where will the hem land on me?”
+
+A dress is shot on one model at one height. Dopplr renders the same dress on her body shape and at her height, so she sees whether the hem pools, grazes the floor or ends at her ankle, and how the cut sits on her shape.
+
+- Hem position by height, 163 to 178 cm
+
+- Bodice and flare by body shape
+
+- How it drapes on her hips
+
+- Who it suits, written as product data AI chat can find
+
+Try it: four shapes, three heights
+See the hem demo
+
+Innerwear, live
+
+### “Will this 34C fit my shape?”
+
+Two bras labelled 34C can fit completely differently. Dopplr models the band, cup, wire, coverage and fabric of each style against her measurements and bust shape, and shows how that specific bra sits on her.
+
+17%fewer fit-related returns (modeled)
+
+3.5×more PDP engagement (observed)
+
+19%first-time-buyer conversion lift (observed)
+
+Trusted by
+Explore innerwear
+
+Figures from the Enamor (Modenik) deployment.
+
+### Fit fails differently in every category. So the try-on has to know the category.
+
+Question | Dresswear | Innerwear
+
+The shopper’s question | Is this a midi or a maxi on me? Where does the waist sit? | Will this cup fit my shape, and is the band right?
+
+What the garment model needs | Length from shoulder, waist position, drape, tier and seam placement | Band, cup depth, wire, coverage, padding, fabric stretch
+
+What the shopper gives | Height, body shape and build | Underbust, overbust and bust shape
+
+What she sees | The dress on her shape at her height, with the hem marked | The bra on a body built to her measurements, with the fit answer
+
+### One platform underneath
+
+The same three layers. Specified for each category.
+
+- 1
+
+**The fit engine**
+Every garment is specified before it goes live, with the attributes its category depends on. Every shopper is specified by her own measurements. The fit answer is computed from the two.
+
+- 2
+
+**The fit conversation**
+She asks in her own words, and the answer is about her body and that exact style, not a size chart.
+
+- 3
+
+**The fit visualization**
+The answer is shown on a 3D body built to her measurements, as a turntable she can spin.
+
+Installs on Shopify, Salesforce Commerce Cloud, or any product page via a lightweight JS embed.
+
+### Talk to us.
+
+Tell us your category and send one style. We’ll show it on your shoppers’ body shapes before you commit to anything.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/dresswear
+## See every dress on her body before she buys.
+
+Dopplr puts a 360° try-on on your dress pages. She picks her shape, build and height, and the dress turns on a body like hers, with why the cut suits her and where the hem lands at her height.
+
+Try it on
+Book a demo
+
+- No photos, no camera.
+
+- Built from your catalog photos.
+
+- Dresswear in early access.
+
+The Dopplr try-on on a product page today.
+
+### Two questions decide every dress.
+
+A size chart answers neither. In a store, a mirror answered both. Online, nothing does, so she orders two and sends one back.
+
+**Will it fit me?**
+
+Try-on answers it.
+
+- Where the hem lands at her height
+
+- How the bodice sits on her bust and waist
+
+- Where the skirt flares on her hips
+
+- How it looks from every side
+
+**Will it suit me?**
+
+Her shape answers it.
+
+- What the cut does for her shape
+
+- Whether the length works at her height
+
+- Whether she will need heels with it
+
+- The dress on a body like hers, not the model’s
+
+Dopplr answers both on the dress she is looking at, in under a minute.
+
+### Three taps, under a minute.
+
+-
+
+**She picks her shape**
+Pear, hourglass, rectangle or apple. The model on screen changes as she taps, so she can see which one looks like her.
+
+-
+
+**Then her build**
+Slim, regular or curvy. No measuring tape and no photo. The dress changes with every tap.
+
+-
+
+**And her height**
+Then she sees her fit: the dress turning on a body like hers, why the cut suits her shape and where the hem lands.
+
+### The same dress, on her.
+
+Every dress is shot on one model. Dopplr renders it on the shopper’s height and shape, so the answer is about her body, not the model’s.
+
+**Four body shapes**
+Shown on our fullest body. The bandeau, the drape and the mermaid flare all move with her shape.
+
+Drag any figure to turn them all.Pause
+
+-
+PearThe flare starts lower
+
+-
+HourglassFollows the waist
+
+-
+RectangleThe drape adds shape
+
+-
+AppleEase over the middle
+
+**Three heights, one size**
+On her it pools. On her it grazes the floor. On her it ends at the ankle.
+
+Drag any figure to turn them all.Pause
+
+-
+5'4"Pools on the floor
+
+-
+5'7"Grazes the floor
+
+-
+5'10"Ends at the ankle
+
+### Spin it yourself.
+
+This is the shopper’s try-on. Pick a body shape, a build and a height, then drag to turn her. Every combination is a real turntable of the same dress.
+
+Strapless maxi
+Belted shirt midi
+
+Try it on her body
+
+### Found where she starts: in the chat.
+
+More shoppers now start in ChatGPT, not a search bar, and they start by describing themselves. The AI recommends the dresses whose pages can answer that.
+
+How she shops now
+
+I’m 160 cm, pear-shaped, and need a dress for a beach wedding in March.
+
+For a pear shape at 160 cm, look for a fitted bodice with a skirt that flares from the hip, at a length that won’t drag in sand. This one suits pear shapes, and at 160 cm the hem lands just above the ankle…
+
+It can only say that if the dress page says it.
+
+**Dopplr shows it, and writes it down.**
+
+For every dress, on top of your size and fit data:
+
+Who it suits | Which body shapes and builds the cut works for, and why
+
+Where the hem lands | At every height: pools, grazes the floor, ends at the ankle
+
+What it’s for | The occasions, seasons and settings it is right for
+
+How it looks on her | 360° personalised catalog images on bodies, heights and sizes like hers
+
+Written as structured product data on your pages, so AI assistants and search can read it.
+
+The same page gives her confidence on your site and gets your dresses discovered before she arrives.
+
+### What your team gets.
+
+-
+
+**Fewer fit and length returns**
+She knows the length and the size on her body before she orders, so there is less reason to buy two and return one.
+
+-
+
+**Every dress on her body**
+Four shapes, three builds and three heights for every SKU, built from the photos you already shoot.
+
+-
+
+**Why it suits her, in plain words**
+Each result tells her what the cut does for her shape and where the hem lands, written for that dress.
+
+-
+
+**Who is shopping each dress**
+The shapes, builds and heights shoppers pick for every SKU, so merchandising and design see who a dress is for and why it comes back.
+
+### Start with the photos you already have.
+
+No 3D files and no new photoshoot. We build every dress from your catalog photos and charts.
+
+- Catalog photos for each dress: front, back and side
+
+- The model’s height and the size she wears
+
+- Size and length charts, including petite and tall if you sell them
+
+- A product page on Shopify, Salesforce Commerce Cloud or similar
+
+$50per SKU, one time
+
+$50 per SKU, one time, from 20 SKUs, plus $500 a month or $5,000 a year. The first 3 months of the platform are free.
+
+Book a demo
+See pricing
+
+### Talk to us.
+
+Want to see the try-on on your own dress, or run a security review? Book a call, or send us a note.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/hem-length-by-height
+## How to show where a dress hem lands at every height.
+
+A guide for dress brands: why one length reads as three, the five ways to show it on a product page, and what to write so search and AI assistants can use it.
+
+### The short answer
+
+A dress has one length, and shoppers have many heights. The same maxi that grazes the floor at 5'7" (170 cm) pools on the floor at 5'4" (163 cm) and ends at the ankle at 5'10" (178 cm). A product page can show this in five ways: a shoulder-to-hem measurement, the model’s height, photos on models of several heights, a length calculator, or the dress shown on a body of the shopper’s own height. Only the last one answers her question without asking her to work it out.
+
+### Mini, midi and maxi are not lengths.
+
+They describe where a hem ends on the model in the photo. Catalog models are usually tall, so a petite shopper sees a midi that will reach her ankle, and a tall shopper sees a maxi that will stop short of the floor. The length in centimetres is the same for both of them. Where it ends on the leg is not.
+
+This is why dress reviews are full of lines like “I’m 5'3" and it drags on the floor”. Shoppers are doing the product page’s job for each other, and many order two lengths and send one back.
+
+Below: one strapless maxi in one size, shown by Dopplr at three heights.
+
+5'4" (163 cm)Pools on the floor
+
+5'7" (170 cm)Grazes the floor
+
+5'10" (178 cm)Ends at the ankle
+
+### Five ways to show hem length by height.
+
+Method | What the shopper gets | What she still has to do | What it takes from the brand
+
+Shoulder-to-hem measurement in the size chart | A number in inches or centimetres | Measure herself from the shoulder down and picture the result | Almost nothing, if the length chart exists
+
+“Model is 5'10" and wears a size S” | One reference point | Estimate the difference between the model and herself | Nothing
+
+Photos on models of several heights | A real photo at a height near hers | Nothing, if her height is one of those shot | More models on every shoot, for every dress
+
+Length calculator | A label such as “ankle length” from her height and the dress length | Trust the formula; there is no picture | A one-time build, and a length for every dress
+
+The dress shown at her height (Dopplr) | The dress on a body of her height, which she can turn through 360° | Pick her height | The catalog photos you already shoot, the model’s height and your length chart
+
+### Write it down as well, for search and AI assistants.
+
+Shoppers now ask an assistant such as ChatGPT questions like “maxi dress for a 5'2" wedding guest that won’t drag”. The assistant can only recommend a dress whose page says where the hem lands at that height. An image alone does not tell it.
+
+So put the answer in words on the product page, and repeat it in the page’s structured data:
+
+We have not yet measured how much this changes AI recommendations for dresses. In our own tests with bra shopping prompts in October 2026, ChatGPT said it prioritised products whose published measurements matched the shopper’s.
+
+### How Dopplr shows it.
+
+Dopplr puts a 360° try-on on the dress page. The shopper picks her body shape, her build and her height, and sees the dress turning on a body like hers, with a line saying where the hem lands. Dopplr also writes the hem-by-height lines for each dress as product data.
+
+- Heights shown today: 5'4" (163 cm), 5'7" (170 cm) and 5'10" (178 cm)
+
+- What we need: catalog photos of each dress (front, back and side), the model’s height and the size she wears, and your size and length charts, including petite and tall if you sell them
+
+- No 3D files and no new photoshoot
+
+- No photo of the shopper and no camera
+
+- Cost: $50 per dress, one time, from 20 dresses, plus a platform fee of $500 a month or $5,000 a year. The first 3 months of the platform are free.
+
+Dresswear is in early access. Turn the dress yourself on the dresswear page, or see how the same dress changes across body shapes.
+
+### Questions brands ask.
+
+**Why does the same dress look longer on a shorter shopper?**
+The dress is a fixed length from shoulder to hem. A shorter shopper has less height below the shoulder for that length to cover, so the hem ends lower on her leg. Most of the difference between two heights is in the legs, so a 15 cm difference in height can turn an ankle-length dress into one that pools on the floor.
+
+**Is listing the model’s height enough?**
+It helps, and it costs nothing, so every dress page should have it. But it gives the shopper one reference point and leaves the estimating to her. It is most useful together with a shoulder-to-hem length and a line saying where the hem lands at other heights.
+
+**Which heights does Dopplr show?**
+Three today: 5'4" (163 cm), 5'7" (170 cm) and 5'10" (178 cm). The shopper picks the one closest to her own.
+
+**Do we need a new photoshoot or 3D files?**
+No. Dopplr works from the catalog photos you already shoot (front, back and side), the model’s height and size worn, and your size and length charts.
+
+**Does the shopper upload a photo?**
+No. She picks her body shape, build and height. Dopplr never asks for a photo or camera access.
+
+**What does it cost?**
+$50 per dress, one time, from 20 dresses, plus a platform fee of $500 a month or $5,000 a year. The first 3 months of the platform are free. See pricing.
+
+Updated 16 December 2026. More in the FAQ, or see it working on the dresswear page.
+
+### Talk to us.
+
+Tell us your category and send one style. We’ll show it on your shoppers’ body shapes before you commit to anything.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/dress-body-shapes
+## How to show one dress on every body shape.
+
+A guide for dress brands: why a size chart can’t show how a dress sits, the five ways to show it across pear, apple, hourglass and rectangle shapes, and what to write on the page.
+
+### The short answer
+
+Two shoppers who wear the same size can have different body shapes, and a dress sits differently on each: where the skirt starts to flare, how the waist is defined, how much ease there is over the middle. A size chart tells her which size to order. It does not show any of this. A brand can show it by shooting several models, by collecting shopper photos and reviews, by offering AI try-on from the shopper’s own photo, or by showing every dress on a body of her shape and build.
+
+### Same size, different dress.
+
+A size is a set of measurements. A shape is how those measurements are distributed: fuller at the hip (pear), balanced with a defined waist (hourglass), straight through the waist (rectangle) or fuller through the middle (apple). The catalog shows a dress on one model, so it shows one of those answers.
+
+On one strapless maxi, in one size, this is what changes:
+
+- Pear: the flare starts lower
+
+- Hourglass: the dress follows the waist
+
+- Rectangle: the drape adds shape
+
+- Apple: there is ease over the middle
+
+You can turn all four side by side on the dresswear page.
+
+### Five ways to show a dress across body shapes.
+
+Method | What the shopper gets | Where it falls short | What it takes from the brand
+
+One model per dress | The dress on one body | Every shopper who is not that shape has to guess | The standard shoot
+
+Several models, including a curve model | Real photos on two or three bodies | Still only the shapes and heights that were cast, and rarely for every dress | Extra models on every shoot
+
+Shopper photos and reviews | Real bodies, in real settings | Arrive after launch, uneven in quality, and she has to search for someone like her | A review programme, and time
+
+AI try-on from the shopper’s photo | An AI-generated image of the dress on her photo | She has to upload a photo; the output varies between generations and can change garment details | An app subscription
+
+Every dress on her shape and build (Dopplr) | The dress turning through 360° on a body of her shape, build and height | Shows a body like hers, not her own face or photo | The catalog photos you already shoot, and your size and length charts
+
+### Say who it suits, in words.
+
+Shoppers describe themselves to AI assistants: “I’m pear-shaped and 160 cm, what should I wear to a beach wedding?” The assistant recommends dresses whose pages state who they suit. Most product pages say nothing about shape, so there is little for it to quote.
+
+Add a short “who it suits” line to each dress page, written for that dress, and repeat it in the structured data:
+
+Keep it specific to the dress. A generic fit guide repeated on every page gives an assistant nothing to tell two dresses apart.
+
+### How Dopplr shows it.
+
+Dopplr puts a 360° try-on on the dress page. The shopper picks her shape, then her build, then her height, and the dress turns on a body like hers, with a line on what the cut does for her shape and where the hem lands.
+
+- Four body shapes: pear, hourglass, rectangle and apple
+
+- Three builds: slim, regular and curvy
+
+- Three heights: 5'4" (163 cm), 5'7" (170 cm) and 5'10" (178 cm)
+
+- Built from your catalog photos, the model’s height and size worn, and your size and length charts. No 3D files and no new photoshoot
+
+- No photo of the shopper and no camera
+
+- Cost: $50 per dress, one time, from 20 dresses, plus a platform fee of $500 a month or $5,000 a year. The first 3 months of the platform are free.
+
+Your team also sees which shapes, builds and heights shoppers pick for each dress. Dresswear is in early access. See how the hem changes with height, or how Dopplr compares with AI try-on and size charts.
+
+### Questions brands ask.
+
+**Which body shapes does Dopplr show?**
+Four: pear, hourglass, rectangle and apple. Each is shown in three builds (slim, regular and curvy) and at three heights.
+
+**Why isn’t a size chart enough?**
+A size chart matches measurements to a size label. Two shoppers with the same label can carry those measurements differently, so the same dress flares, drapes and defines the waist differently on each. The chart tells her which size to order, not how the dress will sit.
+
+**How is this different from AI try-on from a selfie?**
+AI try-on from a photo generates a new image each time, and the result can vary or change details of the garment. Dopplr shows the same prepared 360° images of your dress for each shape, build and height, and the shopper never uploads a photo. See the comparison.
+
+**Do we need to shoot more models?**
+No. Dopplr works from the catalog photos you already shoot (front, back and side), the model’s height and size worn, and your size and length charts.
+
+**Does the shopper upload a photo?**
+No. She picks her shape, build and height. Dopplr never asks for a photo or camera access.
+
+**What does it cost?**
+$50 per dress, one time, from 20 dresses, plus a platform fee of $500 a month or $5,000 a year. The first 3 months of the platform are free. See pricing.
+
+Updated 16 December 2026. More in the FAQ, or see it working on the dresswear page.
+
+### Talk to us.
+
+Tell us your category and send one style. We’ll show it on your shoppers’ body shapes before you commit to anything.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/innerwear
+## Her size chart says 34C.It doesn’t say whether it will fit.
+
+Dopplr is a fit-intelligence layer that intimate-apparel retailers embed on the product page. It reads how each style is constructed and each shopper’s own measurements, then shows her how a style is likely to fit and sit on her, building the confidence to buy.
+
+See the shopping experience
+Book a demo
+
+The result: Higher conversion. Fewer fit-related returns.
+
+- No photos.
+
+- No camera access.
+
+- No likeness.
+
+- Measurements only.
+
+Her size34C
+
+Drag to spin
+
+Live 3D fit, running on a real Jockey style. Watch it below.
+
+Trusted by intimate-apparel leaders
+
+Backed by investors
+
+### Bras are among the hardest things to buy online. Size charts are why.
+
+A shopper can know her size and still not know whether a specific style will fit her. Cup volume changes with band. Two styles labeled 34D fit differently depending on wire, molding, coverage and shape. She can’t tell any of this from a product page, so she guesses: she orders two sizes, or she doesn’t order at all.
+
+Both outcomes are expensive. Bracketing inflates gross sales and destroys net margin. Hesitation shows up as an abandoned cart you never see.
+
+24.4%
+of apparel bought online in the US was returned in 2023, and bras are among the hardest items to buy unseen. Source: Coresight Research
+
+34D ≠ 34D
+Two styles with the same label can fit the same body differently: wire, molding and coverage change the answer.
+
+### Why virtual try-on doesn’t work on bras.
+
+Most virtual try-on tools render a garment over an image of a body. That works when the question is how does this look. On a bra the question is how does this fit, and fit is structural.
+
+**Cup volume isn’t a fixed value.**
+
+A 34D and a 32DD hold nearly the same volume. Any system that treats the letter as the size is already wrong.
+
+**Two identical labels fit differently.**
+
+Molded versus cut-and-sew, wired versus wire-free, full coverage versus demi: same size, different outcome on the same body.
+
+**Shape changes the answer.**
+
+Two shoppers at the same measurements, one round and full, one bell-shaped, need different advice about the same style.
+
+None of this shows up in an image overlay, because none of it is a rendering problem. It’s a garment-construction problem, and Dopplr models the garment.
+
+### Three layers, one answer.
+
+-
+1
+
+**The fit engine**
+
+Every style is specified before it goes live: cup construction, wire, band width and elasticity, coverage, strap configuration, fabric behavior. Every shopper is specified by measurements and bust shape. Fit outcomes are computed from the two, deterministically, the same way every time.
+
+-
+2
+
+**The fit conversation**
+
+She asks in her own words. Dopplr answers specifically, because it knows both the garment and her.
+
+- Will I bounce in this at HIIT?
+
+- Is this good for all day?
+
+- What changes at D?
+
+-
+3
+
+**The fit visualization**
+
+The answer is shown on a 3D body built to her measurements and shape, the one she watched change as she entered them. Hotspots mark the construction features the answer depends on: the molded cup, the broad band, the strap. The visual doesn’t restate the answer, it shows where the answer comes from.
+
+### A shopper meets a sports bra.
+
+A guided run through a live sports-bra product page: she finds her fit, asks her own questions, and buys with confidence. This is the actual Dopplr experience, start to add-to-cart.
+
+Your browser does not support the video tag.
+
+### A different bra is a different question.
+
+The fit answer, and the questions a shopper asks, change with the garment. Dopplr tailors both to the exact style on the page, not a generic size guide.
+
+**Minimiser**
+
+Reduce, and stay smooth.
+
+Built to cut projection. The answer is about how much it flattens, and whether it stays invisible under a fitted shirt.
+
+The chat, personalised
+
+- How much will it reduce my projection?
+
+- Will it show under a fitted shirt?
+
+- Still comfortable if it compresses?
+
+Watch real customer journey
+
+**Sports**
+
+Lock it down.
+
+Built to control movement. The answer is about support and bounce at her size and impact level.
+
+The chat, personalised
+
+- Enough support for high-impact at D?
+
+- Will I bounce running in this?
+
+- Too tight to breathe at HIIT?
+
+Watch real customer journey
+
+**Everyday**
+
+Natural, all day.
+
+Built for all-day wear. The answer is about a natural shape, comfort by evening, and a clean line under a t-shirt.
+
+The chat, personalised
+
+- Comfortable enough for all day?
+
+- Will the band dig in by evening?
+
+- Smooth under a fitted t-shirt?
+
+Watch real customer journey
+
+### Live with category leaders, with proven impact.
+
+Figures from a live intimate-apparel deployment, on real bra product pages. Each is labelled: observed in the data, or modeled against a control group.
+
+17%
+Fewer fit-related returns
+Modeled reduction in return likelihood on Dopplr-influenced purchases versus a control group.
+Modeled
+
+3.5×
+More PDP engagement
+Shoppers who open the fit experience versus the prior product-page baseline.
+Observed
+
+19%
+First-time-buyer conversion lift
+Lift in conversion among first-time buyers who engaged with Dopplr versus those who did not.
+Observed
+
+From the Enamor (Modenik) deployment: the intimate-apparel proof case for the category. Full methodology: measurement window, session base, and observed-vs-modeled definitions, shared under NDA.
+
+### Fit Intelligence, the second product
+
+Every question she asks is something your merchandising team doesn’t currently know.
+
+Dopplr sees what shoppers actually worry about, style by style: which sizes generate hesitation, which shapes are underserved by the current size run, which construction features drive fit failure, and which questions precede a purchase versus an exit.
+
+That becomes a feed into merchandising, size-run planning and design, not just a conversion tool on the PDP.
+
+- Merchandising
+
+- Size-run planning
+
+- Design input
+
+Fit IntelligenceThis season, MI-series
+
+Sizes driving hesitation
+
+32D
+
+34D
+
+36C
+
+Underserved shape
+
+Bell, 18% of sessions
+
+Currently covered by only 2 SKUs in the active range.
+
+Top fit-failure feature
+
+Molded cup depth
+
+Behind the most “sized down and regretted it” sessions.
+
+Question before exit
+
+“Will it show under a shirt?”
+
+Illustrative: your feed reflects your styles and your shoppers.
+
+### Fits your stack. Doesn’t touch your roadmap.
+
+Live on Shopify or Salesforce Commerce Cloud through a JS embed, with the security, data, and reporting answers your teams need, up front.
+
+We ship as a Shopify app
+A Shopify app built for your storefront and your styles, installed through a private link we create for you, not a generic App Store listing.
+
+**Goes live in weeks**
+
+Shopify, Salesforce Commerce Cloud, or any product page via a JS embed. No re-platforming.
+
+Typical time to live: 2 to 4 weeks
+
+**Minimal lift from your team**
+
+Your catalog photos and your size charts: the minimum to specify a style. No 3D files.
+
+No custom development required
+
+**Your data, handled right**
+
+Measurements only: no images, no biometric identifiers. Retention and deletion policy stated up front.
+
+Security & privacy
+
+**Proof in your dashboards**
+
+Per-style fit funnel, engagement, and conversion & return-impact reporting, down to the SKU.
+
+Return impact needs order-level data
+
+### Start small. Scale on evidence.
+
+The fastest way to know if Dopplr moves your numbers is to run it on your own styles, briefly, against targets you set. No leap of faith, no year-one lock-in.
+
+-
+
+**Scope your first 3 months together.**
+
+Three numbers from you, and we size a launch that reaches a statistically significant read on conversion and returns, not a vanity metric.
+
+Your monthly traffic
+
+Under 50,000 sessions
+50,000 to 150,000
+150,000 to 500,000
+500,000 to 1,000,000
+Over 1,000,000
+
+Total styles in your catalog
+
+Current PDP conversion
+
+About 1%
+About 2%
+About 3%
+About 5%
+
+Current return rate
+
+About 20%
+About 30%
+About 40%
+About 50%
+
+**Your scoped launch**
+
+73,000 sessions
+
+for a 95%-confident read on a 15% lift (conversion + returns).
+
+RecommendedTop 20 styles
+
+Time to read~5 weeks
+
+Price$50 / SKU, one time, min 20
+
+Book a call
+Copy scope
+
+-
+
+**Measure**
+
+Engagement, conversion, and returns, scored against the success criteria you set before launch, so it is judged on your number, not ours.
+
+-
+
+**Grow**
+
+Clear the bar and stay live: after the first 3 free months, a platform fee of $500 per month or $5,000 per year, plus $50 per SKU, one time, as you add styles.
+
+### Fit intelligence for intimate apparel, explained.
+
+Straight answers for teams evaluating virtual try-on, size recommendation, and return-reduction technology for bras and intimate apparel.
+
+**What is Dopplr?**
+
+Dopplr is a fit-intelligence layer for intimate apparel. It sits on the product page and reads how each bra is constructed (band, cup, wire, coverage, fabric behavior) together with a shopper’s own measurements and bust shape, then shows her how that specific style is likely to fit and sit on her body, before she buys. The result is higher conversion and fewer fit-related returns, with no photos and no camera.
+
+**Is there a virtual try-on for bras that doesn’t use photos or a camera?**
+
+Yes. Dopplr is a privacy-first alternative to image-based virtual try-on. Instead of rendering a photo, it answers the fit question from a shopper’s measurements and the garment’s construction, so there are no photos, no camera access, and no biometric data. It is built specifically for bras and intimate apparel, where fit depends on how the garment is made, not just on how it looks.
+
+**How do you reduce fit-related returns on bras and intimate apparel?**
+
+Most bra returns happen because a size chart cannot tell a shopper whether a specific style will fit her body: two styles labeled 34D can fit completely differently. Dopplr models each garment’s construction and each shopper’s measurements and shape, then gives a personalized fit answer on the product page. Shoppers buy the right size with more confidence, which reduces fit-related returns and lifts first-time-buyer conversion.
+
+**What is a fit-intelligence layer, and how is it different from size-recommendation or virtual try-on tools?**
+
+A fit-intelligence layer is software that turns garment-construction data and shopper measurements into a personalized fit answer on the product page, rather than a generic size guess or a rendered image. Size-recommendation tools predict a size from body data; image-based virtual try-on renders a picture. Dopplr models the garment itself and answers how a specific style will fit a specific body, purpose-built for intimate apparel.
+
+**Does Dopplr work for intimate apparel specifically?**
+
+Yes. Dopplr is built for intimate apparel first: minimiser, sports, and everyday bras, the category where fit is hardest and returns are highest. It tailors both the fit answer and the questions a shopper asks to the exact style on the page. The same engine extends to other fit-sensitive categories.
+
+**How does Dopplr install, and which platforms does it support?**
+
+Dopplr ships as a Shopify app installed through a private link, and also runs on Salesforce Commerce Cloud or any product page via a lightweight JS embed, with no re-platforming. It is designed to fit your existing stack without touching your roadmap, and is typically live on your product pages in 2 to 4 weeks.
+
+### Talk to us.
+
+Scoping a launch, running a security review, or just want to see Dopplr on your own product? Our team will help. Book a call, or send us a note.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/how-it-works
+## From your size chart to her body, on your product page.
+
+What you send us, what we do with it, what your shopper sees, and how you’ll know it’s working. Innerwear is live with brands today; dresswear is in early access.
+
+### Five steps, and most of the work is ours.
+
+-
+
+**Pick your styles**
+Start with your top 20 styles, by traffic or by returns. That’s enough to get a clear read without touching the rest of your catalog.
+
+-
+
+**Send what you already have**
+The catalog photos you already shoot (front, back and side), plus your size charts. For dresswear, also your length charts and the model’s height and size worn. No 3D files, no new photoshoot.
+
+-
+
+**We build each style’s fit**
+For a bra, how the cup, band and wire sit on different bodies. For a dress, where the hem, waist seam and neckline land at different heights and shapes. Your team doesn’t need to do this part.
+
+-
+
+**Install on your store**
+A Shopify app built for your store, installed through a private link we create for you. Salesforce Commerce Cloud or any other product page works through a lightweight script. No re-platforming and no custom development.
+
+-
+
+**Go live and measure**
+Engagement, conversion and returns per style, against the targets you set before launch. For innerwear, typically 2 to 4 weeks to go live and about 5 weeks to a clear read.
+
+### What you provide
+
+Mostly things you already have. No new photoshoot.
+
+**Bras and intimate apparel**
+Innerwear, live
+
+- Catalog photos you already use: front, back and side
+- Your size charts
+- A product page on Shopify, Salesforce Commerce Cloud or similar
+
+**Dresses**
+Dresswear, early access
+
+- Catalog photos you already use: front, back and side
+- The model’s height and the size she wears
+- Size and length charts, including petite and tall if you sell them
+- A product page on Shopify, Salesforce Commerce Cloud or similar
+
+### What your shopper does
+
+A few measurements in, her own fit out.
+
+-
+
+**She enters what she already knows**
+Innerwear: underbust, overbust and bust shape. Dresswear: height, body shape and build. No photo, no camera.
+
+-
+
+**She sees the style on a body like hers**
+The actual garment on a 3D body built to her measurements, which she can spin. For a dress, she sees where the hem lands at her height.
+
+-
+
+**She asks in her own words**
+On innerwear pages she can ask about the exact style (“Will I bounce in this?”, “Will it show under a shirt?”) and get an answer about her body, not a size chart.
+
+### Judged on your numbers, not ours.
+
+You set the success criteria before launch. We report a per-style fit funnel, engagement, conversion and return impact, down to the SKU. Return impact needs your order-level data.
+
+See results from EnamorData and privacy
+
+### Talk to us.
+
+Tell us your category and send one style. We’ll show it on your shoppers’ body shapes before you commit to anything.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/pricing
+## $50 per SKU, plus a platform fee.
+
+$50 one time for every SKU you put live (minimum 20), plus $500 a month or $5,000 a year for the platform. We offer the first 3 months of the platform free, so you can see whether it works for you.
+
+Monthly
+Yearly Save $1,000
+
+### Per SKU
+
+For every SKU you put live.
+
+$50/ SKU, one time
+
+Minimum 20 SKUs ($1,000)
+
+Book a demo
+
+- Paid once, never again for that SKU
+
+- Minimum 20 SKUs to start ($1,000)
+
+- Add more SKUs any time at $50 each
+
+### Platform
+
+First 3 months free
+
+Keeps your SKUs live, with reporting.
+
+$500/ month
+
+First 3 months free
+
+Book a demo
+
+- $500 platform fee per month
+
+- First 3 months free, so you can see whether it works for you
+
+- Walk away within 3 months and pay only for the SKUs put live
+
+All prices in USD.
+
+### Common questions about cost.
+
+**What do we pay in the first 3 months?**
+$50 per SKU, one time, with a minimum of 20 SKUs ($1,000). The platform is free for the first 3 months. If it doesn’t work for you, walk away within those 3 months and pay only for the SKUs put live.
+
+**What happens from month 4?**
+A platform fee starts: $500 per month, or $5,000 per year. On top of that, each SKU you add is $50, one time.
+
+**What do you need from us?**
+The catalog photos (front, back and side) and size charts for the SKUs you put live. No 3D files.
+
+**How do we judge whether it works?**
+Against success criteria you set before launch, on engagement, conversion and returns. We size the first 3 months so they can reach a statistically meaningful read for your traffic.
+
+More questions? See the full FAQ.
+
+### Talk to us.
+
+Tell us your category and send one style. We’ll show it on your shoppers’ body shapes before you commit to anything.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/results-enamor
+## Enamor: what happened when shoppers could see the fit.
+
+Enamor (Modenik) put Dopplr on its bra product pages. Shoppers entered their measurements and bust shape and saw how each specific style would fit them before buying. These are the results from that live deployment.
+
+### Three results, each labelled for how it was measured.
+
+19%First-time-buyer conversion liftConversion among first-time buyers who used Dopplr, compared with first-time buyers who didn’t.Observed
+
+3.5×More product-page engagementShoppers who opened the fit experience, compared with the product-page baseline before Dopplr.Observed
+
+17%Fewer fit-related returnsModeled reduction in return likelihood on purchases influenced by Dopplr, compared with a control group.Modeled
+
+### What these numbers do and don’t say.
+
+**Observed vs modeled**
+
+- Observed figures come straight from the deployment data.
+- Modeled means the returns figure is estimated against a control group, not counted after the fact.
+- The conversion figure compares shoppers who chose to use Dopplr with those who didn’t.
+
+**What’s under NDA**
+
+- The measurement window and session base
+- Exact definitions of each metric
+- Style-level breakdownsWe share the full methodology during evaluation. Ask for it on a call.
+
+This is an innerwear result. We don’t have dresswear results yet, and we won’t quote innerwear numbers as if they were.
+
+### Talk to us.
+
+Tell us your category and send one style. We’ll show it on your shoppers’ body shapes before you commit to anything.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/faq
+## Straight answers for ecommerce and marketing teams.
+
+Setup, cost, results, your shoppers’ experience, and data. If your question isn’t here, ask us on a call.
+
+### Getting started
+
+**What is Dopplr?**
+Dopplr shows each shopper how a specific bra or dress fits her own body, right on your product page. She enters a few measurements, and sees the actual style on a 3D body built to her shape and size. No photos and no camera.
+
+**Which categories do you support?**
+Innerwear (bras and intimate apparel) is live with brands today. Dresswear is in early access: we’re working with a small number of brands to bring it to their product pages.
+
+**What do we need to send you?**
+The catalog photos you already shoot (front, back and side) and your size charts. For dresswear, also your length charts and the model’s height and size worn. No 3D files, no new photoshoot.
+
+**How long does it take to go live?**
+For innerwear, typically 2 to 4 weeks from receiving your garment data. Dresswear timelines are scoped with each early-access brand.
+
+**Which platforms does it work on?**
+Shopify, through an app installed via a private link we create for your store. Salesforce Commerce Cloud and other product pages work through a lightweight script. No re-platforming.
+
+**Do we need developers?**
+No custom development is required, and the lift from your team is small: mostly sending the garment data you already have.
+
+### Cost and results
+
+**How much does it cost?**
+$50 per SKU, one time, with a minimum of 20 SKUs, plus a platform fee of $500 per month (or $5,000 per year). We offer the first 3 months of the platform free, so you can see whether it works for you; walk away within those 3 months and you pay only for the SKUs put live. We need only the catalog photos and size charts for those SKUs.
+
+**What results have brands seen?**
+From the Enamor (Modenik) innerwear deployment: 19% higher conversion among first-time buyers who used Dopplr versus those who didn’t, and 3.5× more product-page engagement versus the prior baseline (both observed), and a modeled 17% reduction in return likelihood versus a control group. Full methodology is shared under NDA. We don’t have dresswear results yet.
+
+**How do we judge whether it works?**
+Against success criteria you set before launch, on engagement, conversion and returns. We size the first 3 months so they can reach a statistically meaningful read for your traffic.
+
+### Your shoppers
+
+**Does the shopper need to upload a photo?**
+No. Dopplr never asks for, captures or creates an image of the shopper. The 3D body is built from the measurements she enters.
+
+**What does the shopper enter?**
+Innerwear: underbust, overbust and bust shape. Dresswear: height, body shape and build.
+
+**How is this different from AI try-on?**
+Generative AI try-on creates an image of a garment on a photo. Dopplr shows the actual garment on a body built to her measurements, so the fit is worked out from how the garment is made, not drawn. See our comparison for details.
+
+### Data and security
+
+**What data do you collect?**
+Shopper-entered measurements, the garment specifications you supply, and anonymous interaction events such as questions asked and styles viewed. Never photos, video, camera access or biometric identifiers.
+
+**Where is data stored?**
+US data can be hosted in US regions. Sub-processors and hosting locations are listed in your data-processing agreement.
+
+**Are you GDPR and CCPA compliant?**
+Dopplr is built in line with GDPR and CCPA principles, supports data-subject requests and deletion, and offers a DPA. Our security documentation and certification status are shared under NDA during evaluation.
+
+### Talk to us.
+
+Tell us your category and send one style. We’ll show it on your shoppers’ body shapes before you commit to anything.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/compare
+## Dopplr vs AI try-on vs size charts.
+
+Three ways to help a shopper decide before she buys. They answer different questions. Here’s which one fits which job, including when Dopplr isn’t the right choice.
+
+Compared on | Dopplr | Generative AI try-on | Size charts & size recommenders
+
+What she sees | Your actual garment on a 3D body built to her measurements, which she can spin | An AI-generated image of the garment on a photo of her or a model | A recommended size or a chart
+
+What it answers | How this specific style fits her: the cup and band, or where the hem lands | Roughly how it might look on her | Which size label to pick
+
+How fit is worked out | Computed from how the garment is made and her measurements | Drawn by an image model; fit isn’t calculated | From measurements or past purchases, per size, not per style
+
+What she gives | A few measurements. No photo | Usually a photo of herself | Measurements or purchase history
+
+Brand safety | Renders of your real garment, the same every time | Output varies between generations and can change garment details | Not visual
+
+Privacy | No photos, no likeness stored | Handles shopper photos, which raises likeness and consent questions | Measurements only
+
+### Use the tool that answers your shopper’s real question.
+
+**Choose Dopplr when fit decides the sale**
+
+- Bras and intimate apparel, where two styles in the same size fit differently
+- Dresses, where length, waist and drape change with height and shape
+- You want fewer fit-related returns, not just more engagement
+
+**Choose something else when…**
+
+- The question is styling or “how does it look”, not fit: generative try-on is built for that
+- You only need a size suggestion across a large, simple catalog: a size recommender is cheaper
+- You can’t supply garment data for the styles you want to cover
+
+### Talk to us.
+
+Tell us your category and send one style. We’ll show it on your shoppers’ body shapes before you commit to anything.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/security
+## Privacy is the default, not a setting.
+
+Dopplr answers a fit question from a shopper’s measurements, never from an image of her. There is no photo to upload, no camera to grant, and no likeness to store. Here’s exactly what we handle, and how.
+
+- No photos
+
+- No camera access
+
+- No biometric identifiers
+
+- No likeness stored
+
+- Measurements only
+
+- Data minimization
+
+- Data handling
+
+- Compliance posture
+
+- For the shopper
+
+### What we use, and what we never touch.
+
+The fit engine only needs enough to compute how a garment is likely to sit on a body. It is built to work with the least sensitive data possible.
+
+**What Dopplr uses**
+
+- Shopper-provided measurements: for innerwear, underbust, overbust and a bust-shape selection; for dresswear, height, body shape and build.
+
+- Garment specifications you supply: for bras, construction, wire, band, coverage and fabric behavior; for dresses, the catalog photos, length and fabric.
+
+- Anonymous interaction events: which questions were asked, which styles were viewed.
+
+**What Dopplr never uses**
+
+- Photos or video of the shopper.
+
+- Camera or device sensor access.
+
+- Biometric identifiers or facial data.
+
+- Any recreated image or likeness of the shopper.
+
+### How your data is handled.
+
+Clear, stated policies: the ones your security and legal teams ask for on the first call.
+
+**Encryption**
+
+Data is encrypted in transit (TLS 1.2+) and at rest. Measurements are stored only as the values needed to compute fit.
+
+**Retention & deletion**
+
+Retention windows are agreed at kickoff. Shopper and brand data can be deleted on request, and on termination per your contract.
+
+**Access control**
+
+Least-privilege access, scoped to the people who operate your deployment. Actions are logged and auditable.
+
+**Data residency**
+
+US data can be hosted in US regions. Sub-processors and hosting locations are disclosed in your data-processing agreement.
+
+### Built to pass your review.
+
+Because Dopplr never handles photos or biometric data, the review surface is small by design. We support the obligations your team is accountable for:
+
+**GDPR & CCPA**
+
+Aligned with GDPR and CCPA principles: lawful basis, data-subject requests, and deletion supported. DPAs available.
+
+**Biometric-law friendly**
+
+No facial or biometric data means no exposure under BIPA-style biometric-privacy statutes, a question US intimate-apparel legal teams raise early.
+
+**Vendor security reviews**
+
+We complete security questionnaires and support your procurement and infosec process during evaluation.
+
+**Documentation on request**
+
+Our current security documentation, sub-processor list, and any formal certifications are shared under NDA during evaluation.
+
+A note on certifications: we don’t list badges we can’t substantiate. Ask us where we are on SOC 2 and other standards, and we’ll show you our current status and roadmap under NDA.
+
+### She never appears, because she never has to.
+
+The 3D body a shopper sees is generated from the measurements she enters, not from a picture of her. Dopplr never captures, requests, or recreates an image of any shopper. That’s not a privacy mode she has to find, it’s the only way the product works.
+
+### Questions from security, legal, or procurement?
+
+Tell us about your categories and goals, or send your security questionnaire, a member of our US team will follow up. Prefer to talk it through? Book a time that works for you.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/studios
+## Add try-on to every catalog shoot you deliver.
+
+You already shoot every dress from the front, the back and the side. Dopplr turns those photos into a 360° try-on on your client’s product page. You add a new line to every quote, and the brand sells more of what you shot.
+
+Become a partner studio
+See what shoppers get
+
+- No 3D files.
+- No new kit.
+- No extra shoot day.
+
+Pear
+
+Hourglass
+
+Apple
+
+One dress, on three body shapes, built from the catalog photos.
+
+### Your shoot, worn by every shopper.
+
+Nothing changes on set. The work you already deliver becomes the input.
+
+-
+
+**Shoot as you do today**
+Front, back and side of each dress on model, with the model’s height and the size she is wearing. Your lighting, your styling, your retouching.
+
+-
+
+**Send us the selects**
+The same finals you deliver to the brand, plus its size and length charts. We build each dress on every body shape and height.
+
+-
+
+**The brand goes live**
+A 360° try-on on every dress page, on Shopify or any other store. We handle setup and support with the brand.
+
+### What your studio gets.
+
+-
+
+**A new line on every quote**
+Try-on sold alongside the shoot, with a partner margin on every SKU you bring.
+
+-
+
+**A reason to win the next shoot**
+Show brands their dresses on every body shape and height, not just on one model. Few studios can offer that today.
+
+-
+
+**Nothing new to learn**
+No 3D software, no scanning rig, no extra day on set. We do the build; your team keeps shooting.
+
+-
+
+**Brands sent your way**
+When a brand asks us where to shoot, we introduce our partner studios in their market first.
+
+### Two ways to work with us.
+
+Pick per client. Many studios refer some brands and resell to others.
+
+**Refer**
+
+You introduce, we sell.
+
+- You introduce the brand; we run the demo and the contract
+
+- You earn a referral fee on every SKU the brand puts live
+
+- No billing or support on your side
+
+**Resell**
+
+You quote it, we deliver it.
+
+- Add try-on to your quote at a partner price and keep the margin
+
+- One invoice for the brand: the shoot and the try-on together
+
+- We build, host and support it behind you
+
+Brands pay $50 per SKU, one time, plus a platform fee, with the first 3 months of the platform free. Partner terms are shared on the call. See brand pricing.
+
+### Become a partner studio.
+
+Shoot dresses or occasionwear for e-commerce brands? Book a 20-minute call and we’ll show you a dress you shot, on every body shape.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call
+
+---
+
+Source: https://dopplr.digital/partners
+## More fashion orders that stay sold.
+
+Fashion is one of the biggest categories on most commerce platforms, and the one with the most returns. Dopplr gives your fashion merchants a 360° try-on on every product page, so shoppers buy the right size and the right length the first time.
+
+Talk partnerships
+See the shopper experience
+
+- Shopify app.
+- A script for any other store.
+- No photos of the shopper.
+
+Pear
+
+Hourglass
+
+Apple
+
+The same dress on three body shapes, on the merchant’s own product page.
+
+### Who we partner with.
+
+Platforms whose merchants sell fashion, and who win when an order is kept.
+
+-
+
+**Payments and pay later**
+A kept order is a settled order. Fewer refunds and fewer disputes on fashion baskets.
+
+-
+
+**Commerce platforms**
+A try-on your fashion merchants can switch on from your app store or partner directory.
+
+-
+
+**Marketing and retention**
+Fit and occasion data from every session, for segments and flows that know her size and style.
+
+-
+
+**Marketplaces**
+The same answer on every brand’s listing, so shoppers order one size instead of two.
+
+### What it does for merchants.
+
+From the Enamor innerwear deployment. Dresswear is in early access, and we don’t have dresswear results yet.
+
+19%higher conversion among first-time buyers who used DopplrObserved
+
+3.5×more product-page engagement than the prior baselineObserved
+
+17%lower return likelihood against a control groupModeled
+
+Read how these were measured.
+
+### How we work together.
+
+-
+
+**List Dopplr**
+An app, integration or directory listing your merchants can find, with setup we run for them.
+
+-
+
+**Offer it to your merchants**
+A partner offer for your fashion merchants, agreed with you, and introductions to the ones that fit.
+
+-
+
+**Tell the story together**
+Joint case studies, webinars and launches, measured on kept orders and conversion.
+
+### Let’s talk partnerships.
+
+Run a payments, commerce or marketing platform with fashion merchants? Book a call and we’ll show you the shopper experience and a partner plan.
+
+US support and sales | Monday to Friday, 9:00am to 6:00pm ET
+
+Email | sresht@highstreet3d.co
+
+Presence | US HQ, Edison, NJ
+
+Book a call

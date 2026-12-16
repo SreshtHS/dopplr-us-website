@@ -43,4 +43,4 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://dopplr.info/sitemap.xml
+Sitemap: https://dopplr.digital/sitemap.xml
