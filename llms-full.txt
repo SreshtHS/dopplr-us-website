@@ -307,7 +307,7 @@ A guide for dress brands: why one length reads as three, the five ways to show i
 
 ### The short answer
 
-A dress has one length, and shoppers have many heights. The same maxi that grazes the floor at 5'7" (170 cm) pools on the floor at 5'4" (163 cm) and ends at the ankle at 5'10" (178 cm). A product page can show this in five ways: a shoulder-to-hem measurement, the model’s height, photos on models of several heights, a length calculator, or the dress shown on a body of the shopper’s own height. Only the last one answers her question without asking her to work it out.
+A dress has one length, and shoppers have many heights. The same maxi that grazes the floor at 5'7" (170 cm) pools on the floor at 5'4" (163 cm) and ends at the ankle at 5'10" (178 cm), and the same mini that sits a little above the knee at 5'4" is high on the thigh at 5'10". A product page can show this in five ways: a shoulder-to-hem measurement, the model’s height, photos on models of several heights, a length calculator, or the dress shown on a body of the shopper’s own height. Only the last one answers her question without asking her to work it out.
 
 ### Mini, midi and maxi are not lengths.
 
@@ -322,6 +322,16 @@ Below: one strapless maxi in one size, shown by Dopplr at three heights.
 5'7" (170 cm)Grazes the floor
 
 5'10" (178 cm)Ends at the ankle
+
+The same thing happens at the short end. A mini that sits a little above the knee at 5'4" is high on the thigh at 5'10". For a tall shopper that decides whether she can wear it to work, and the model photo cannot tell her.
+
+Below: one sequin mini in one size, at the same three heights.
+
+5'4" (163 cm)A little above the knee
+
+5'7" (170 cm)Mid-thigh
+
+5'10" (178 cm)High on the thigh
 
 ### Five ways to show hem length by height.
 
